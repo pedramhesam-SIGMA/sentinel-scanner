@@ -1,0 +1,30 @@
+{
+ "version": "p15-1.1",
+ "updated_utc": "2026-11-30T18:55:07Z",
+ "rule": "P15-1, doc 123c section 3; paper only",
+ "bets_logged": 0,
+ "bets_settled": 0,
+ "losses": 0,
+ "staked": 0,
+ "net": 0,
+ "ret_per_dollar_pct": null,
+ "boot95_lower_pct": null,
+ "worst_day_net": 0.0,
+ "days_with_bets": 0,
+ "span_days": 0,
+ "bets_per_day": null,
+ "by_group": {},
+ "slot_status_counts": {
+  "OK": 1
+ },
+ "daily": {},
+ "pass_bar": {
+  "bets_at_least_3000": false,
+  "span_at_least_28_days": false,
+  "ret_above_0.3pct": false,
+  "boot95_lower_above_0": false,
+  "worst_day_better_than_minus_40": true,
+  "fee_type": "quadratic (taker only), multiplier 1, read from series list Nov 29 and Nov 30, 2026",
+  "ALL_PASS": false
+ }
+}
