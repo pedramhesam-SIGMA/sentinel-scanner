@@ -1,0 +1,41 @@
+# SENTINEL P15-1 paper logger (doc 124). READ-ONLY public Kalshi data. No secrets, no keys, no orders.
+# One run covers about 5 h 45 min of slots; the hourly schedule plus the concurrency group keeps one run
+# going and one waiting, so coverage is continuous. Logs are pushed to branch p15-log (never to main).
+# Stop switch: add a file named p15/HALT on main, or disable this workflow in the Actions tab.
+name: p15-paper
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: p15-paper
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: code
+      - name: Run P15-1 paper logger
+        env:
+          REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          if [ -f code/p15/HALT ]; then echo "HALT file present, not logging"; exit 0; fi
+          python3 code/p15/test_p15.py
+          git config --global user.name "sentinel-p15"
+          git config --global user.email "sentinel-p15@users.noreply.github.com"
+          if git ls-remote --exit-code --heads "$REPO_URL" p15-log >/dev/null; then
+            git clone -q --depth 5 --branch p15-log "$REPO_URL" logrepo
+          else
+            mkdir logrepo && cd logrepo
+            git init -q -b p15-log && git remote add origin "$REPO_URL"
+            mkdir -p log && echo "P15-1 paper log (doc 124). Written by the p15-paper workflow. Paper only." > README.md
+            git add -A && git commit -q -m "p15-log start" && git push -q origin p15-log
+            cd ..
+          fi
+          cp code/p15/commit.sh logrepo/commit.sh
+          python3 code/p15/p15_paper.py logrepo/log --minutes 345
