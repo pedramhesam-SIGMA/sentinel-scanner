@@ -1,6 +1,6 @@
 # SENTINEL P15-1 paper logger (doc 124). READ-ONLY public Kalshi data. No secrets, no keys, no orders.
 # One run covers about 5 h 45 min of slots; the hourly schedule plus the concurrency group keeps one run
-# going and one waiting, so coverage is continuous. Logs are pushed to branch p15-log (never to main).
+# going and one waiting, so coverage is continuous. Each run also queues its own successor (self-chaining). Logs are pushed to branch p15-log (never to main).
 # Stop switch: add a file named p15/HALT on main, or disable this workflow in the Actions tab.
 name: p15-paper
 on:
@@ -12,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write
 jobs:
   log:
     runs-on: ubuntu-latest
@@ -25,6 +26,11 @@ jobs:
           REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
         run: |
           if [ -f code/p15/HALT ]; then echo "HALT file present, not logging"; exit 0; fi
+          # Self-chaining: queue the next run now. The concurrency group holds it until this run ends,
+          # so coverage does not depend on GitHub's unreliable cron (the hourly cron is only a backup).
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/p15_paper.yml/dispatches" \
+            -d '{"ref":"main"}' || echo "chain dispatch failed (cron backup remains)"
           python3 code/p15/test_p15.py
           git config --global user.name "sentinel-p15"
           git config --global user.email "sentinel-p15@users.noreply.github.com"
