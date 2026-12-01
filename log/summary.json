@@ -1,13 +1,13 @@
 {
  "version": "p15-1.1",
- "updated_utc": "2026-12-01T10:40:06Z",
+ "updated_utc": "2026-12-01T10:55:06Z",
  "rule": "P15-1, doc 123c section 3; paper only",
  "bets_logged": 133,
- "bets_settled": 131,
+ "bets_settled": 133,
  "losses": 0,
- "staked": 1298.16,
- "net": 11.84,
- "ret_per_dollar_pct": 0.912,
+ "staked": 1317.86,
+ "net": 12.14,
+ "ret_per_dollar_pct": 0.921,
  "boot95_lower_pct": 0.799,
  "worst_day_net": 2.06,
  "days_with_bets": 2,
@@ -15,22 +15,22 @@
  "bets_per_day": null,
  "by_group": {
   "CMDTY": {
-   "bets": 50,
+   "bets": 51,
    "losses": 0,
-   "net": 4.84,
-   "staked": 495.16,
-   "ret_per_dollar_pct": 0.977
+   "net": 4.98,
+   "staked": 505.02,
+   "ret_per_dollar_pct": 0.986
   },
   "CRYPTO": {
-   "bets": 81,
+   "bets": 82,
    "losses": 0,
-   "net": 7.0,
-   "staked": 803.0,
-   "ret_per_dollar_pct": 0.872
+   "net": 7.16,
+   "staked": 812.84,
+   "ret_per_dollar_pct": 0.881
   }
  },
  "slot_status_counts": {
-  "OK": 64
+  "OK": 65
  },
  "daily": {
   "2026-11-30": {
@@ -39,8 +39,8 @@
    "losses": 0
   },
   "2026-12-01": {
-   "net": 9.78,
-   "bets": 105,
+   "net": 10.08,
+   "bets": 107,
    "losses": 0
   }
  },
