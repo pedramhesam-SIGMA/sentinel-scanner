@@ -1,3 +1,31 @@
 seq,time_et,date,event,ticker,checkpoint,H,L,P,R,IBS,range_pct,decision,reason,detail
 1,2026-11-24 13:59:28,2026-11-24,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
 2,2026-11-27 16:47:41,2026-11-27,"half day, no action",,,,,,,,,skipped,half day,
+3,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-11-24 tickers=SPY/QQQ/IWM/DIA
+4,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-11-24 tickers=SPY/QQQ/IWM/DIA
+5,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-11-24 tickers=SPY/QQQ/IWM/DIA held=none
+6,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA
+7,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA
+8,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA
+9,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA
+10,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA
+11,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-11-25 tickers=SPY/QQQ/IWM/DIA held=none
+12,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA
+13,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA
+14,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA
+15,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA
+16,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA
+17,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-11-30 tickers=SPY/QQQ/IWM/DIA held=none
+18,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA
+19,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA
+20,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA
+21,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA
+22,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA
+23,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-01 tickers=SPY/QQQ/IWM/DIA held=none
+24,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
+25,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
+26,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
+27,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
+28,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
+29,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA held=none
+30,2026-12-03 10:34:47,2026-12-03,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
