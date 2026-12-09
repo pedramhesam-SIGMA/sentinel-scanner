@@ -1,8 +1,8 @@
 {
  "version": "p15-1.1",
- "updated_utc": "2026-12-09T20:10:05Z",
+ "updated_utc": "2026-12-09T20:25:06Z",
  "rule": "P15-1, doc 123c section 3; paper only",
- "bets_logged": 1446,
+ "bets_logged": 1449,
  "bets_settled": 1446,
  "losses": 9,
  "staked": 14326.39,
@@ -12,7 +12,7 @@
  "worst_day_net": -17.62,
  "days_with_bets": 10,
  "span_days": 9.0,
- "bets_per_day": 160.2,
+ "bets_per_day": 160.0,
  "by_group": {
   "CMDTY": {
    "bets": 517,
@@ -30,7 +30,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 862,
+  "OK": 863,
   "SKIP_MAINT": 8
  },
  "daily": {
