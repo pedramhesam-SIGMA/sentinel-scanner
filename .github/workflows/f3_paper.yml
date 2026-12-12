@@ -1,0 +1,48 @@
+# SENTINEL F3 paper logger. READ-ONLY public Kalshi data. No secrets, no keys, no orders.
+# Same design as p15_paper.yml: one run covers about 5 h 45 min of slots; the hourly schedule plus the concurrency
+# group keeps one run going and one waiting, so coverage is continuous. Each run also queues its own successor
+# (self-chaining). Logs are pushed to branch f3-log (never to main).
+# Stop switch: add a file named f3/HALT on main, or disable this workflow in the Actions tab.
+name: f3-paper
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: f3-paper
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: code
+      - name: Run F3 paper logger
+        env:
+          REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: |
+          if [ -f code/f3/HALT ]; then echo "HALT file present, not logging"; exit 0; fi
+          # Self-chaining: queue the next run now. The concurrency group holds it until this run ends,
+          # so coverage does not depend on GitHub's unreliable cron (the hourly cron is only a backup).
+          curl -s -X POST -H "Authorization: Bearer ${{ github.token }}" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/f3_paper.yml/dispatches" \
+            -d '{"ref":"main"}' || echo "chain dispatch failed (cron backup remains)"
+          python3 code/f3/test_f3.py
+          git config --global user.name "sentinel-f3"
+          git config --global user.email "sentinel-f3@users.noreply.github.com"
+          if git ls-remote --exit-code --heads "$REPO_URL" f3-log >/dev/null; then
+            git clone -q --depth 5 --branch f3-log "$REPO_URL" logrepo
+          else
+            mkdir logrepo && cd logrepo
+            git init -q -b f3-log && git remote add origin "$REPO_URL"
+            mkdir -p log && echo "F3 paper log. Written by the f3-paper workflow. Paper only." > README.md
+            git add -A && git commit -q -m "f3-log start" && git push -q origin f3-log
+            cd ..
+          fi
+          cp code/f3/commit.sh logrepo/commit.sh
+          python3 code/f3/f3_paper.py logrepo/log --minutes 345
