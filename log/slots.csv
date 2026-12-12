@@ -1,0 +1,2 @@
+slot_close_utc,decision_utc,status,lag_s,series_ok,series_err,candle_err,late_quotes,markets,bets,bets_nofilter,version
+2026-12-12T06:30:00Z,2026-12-12T06:23:00Z,OK,3.0,8,0,0,0,0,0,0,f3-1.0
