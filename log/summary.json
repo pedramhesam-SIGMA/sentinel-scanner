@@ -1,9 +1,9 @@
 {
  "version": "x1-1.1",
- "updated_utc": "2026-12-13T05:55:27Z",
+ "updated_utc": "2026-12-13T06:00:27Z",
  "first_scan_utc": "2026-12-13T05:36:17Z",
- "scans": 20,
- "scans_ok": 20,
+ "scans": 25,
+ "scans_ok": 25,
  "coverage": null,
  "flags": 1,
  "persisted": 0,
