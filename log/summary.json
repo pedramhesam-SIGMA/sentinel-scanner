@@ -1,38 +1,38 @@
 {
  "version": "x1-1.1",
- "updated_utc": "2026-12-13T22:58:29Z",
+ "updated_utc": "2026-12-13T23:03:34Z",
  "first_scan_utc": "2026-12-13T05:36:17Z",
- "scans": 1045,
- "scans_ok": 1045,
+ "scans": 1050,
+ "scans_ok": 1050,
  "coverage": 1.0,
- "flags": 72,
- "persisted": 17,
- "episodes": 17,
- "episodes_live": 17,
- "distinct_games": 12,
+ "flags": 74,
+ "persisted": 19,
+ "episodes": 19,
+ "episodes_live": 19,
+ "distinct_games": 13,
  "episode_days": 1,
- "paper_net_expected": 49.33,
- "paper_net_for_bar": 49.33,
+ "paper_net_expected": 53.64,
+ "paper_net_for_bar": 53.64,
  "settled": 11,
  "settled_net": 29.29,
  "mismatches": 0,
  "stuck": 0,
- "open": 6,
+ "open": 8,
  "by_league": {
   "NFL": {
    "episodes": 11,
    "net_expected": 31.8
   },
   "CBB": {
-   "episodes": 6,
-   "net_expected": 17.53
+   "episodes": 8,
+   "net_expected": 21.84
   }
  },
  "pass_bar": {
   "rule": "by day 28: >= 30 episodes on >= 10 days, paper net >= $50 (standard fees; realized where settled), zero settlement mismatches and zero stuck trades, coverage >= 90%",
   "episodes_ok": false,
   "days_ok": false,
-  "net_ok": false,
+  "net_ok": true,
   "mismatch_ok": true,
   "coverage_ok": true
  }
