@@ -1,1 +1,3 @@
 slot_close_utc,quote_utc,secs_to_close,group,series,ticker,side,ask,size_at_ask,spread,path_low,contracts,fee,cost,result,net,settled_utc
+2026-12-13T23:30:00Z,2026-12-13T23:23:04Z,415.7,CMDTY,KXWTI15M,KXWTI15M-26DEC131830-30,yes,0.9830,1493.0,0.001,0.82,10,0.02,9.8500,,,
+2026-12-13T23:30:00Z,2026-12-13T23:23:04Z,415.2,CMDTY,KXNATGAS15M,KXNATGAS15M-26DEC131830-30,yes,0.9600,110.77,0.01,0.81,10,0.03,9.6300,,,
