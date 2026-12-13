@@ -1,20 +1,20 @@
 {
  "version": "x1-1.1",
- "updated_utc": "2026-12-13T21:34:07Z",
+ "updated_utc": "2026-12-13T21:39:09Z",
  "first_scan_utc": "2026-12-13T05:36:17Z",
- "scans": 960,
- "scans_ok": 960,
+ "scans": 965,
+ "scans_ok": 965,
  "coverage": 1.0,
- "flags": 51,
- "persisted": 11,
- "episodes": 11,
- "episodes_live": 11,
- "distinct_games": 7,
+ "flags": 52,
+ "persisted": 12,
+ "episodes": 12,
+ "episodes_live": 12,
+ "distinct_games": 8,
  "episode_days": 1,
- "paper_net_expected": 29.29,
- "paper_net_for_bar": 29.29,
- "settled": 4,
- "settled_net": 12.94,
+ "paper_net_expected": 34.09,
+ "paper_net_for_bar": 34.09,
+ "settled": 5,
+ "settled_net": 15.6,
  "mismatches": 0,
  "stuck": 0,
  "open": 7,
@@ -24,8 +24,8 @@
    "net_expected": 26.94
   },
   "CBB": {
-   "episodes": 1,
-   "net_expected": 2.35
+   "episodes": 2,
+   "net_expected": 7.15
   }
  },
  "pass_bar": {
