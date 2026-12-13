@@ -1,1 +1,2 @@
 slot_close_utc,quote_utc,secs_to_close,group,series,ticker,yes_bid,yes_ask,yes_bid_size,yes_ask_size,list_yes_bid,list_yes_ask,volume,decision,side,path_low,path_candles,f3_decision
+2026-12-13T23:15:00Z,2026-12-13T23:08:03Z,416.8,CMDTY,KXBRENT15M,KXBRENT15M-26DEC131815-15,0.78,0.81,98.04,6.0,0.73,0.79,3894.87,out_of_band,,,,out_of_band
