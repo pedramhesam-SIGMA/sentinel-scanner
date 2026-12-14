@@ -1,6 +1,6 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-14T16:23:05Z",
+ "updated_utc": "2026-12-14T16:38:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 55,
  "bets_settled": 55,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 233
+  "OK": 234
  },
  "daily": {
   "2026-12-13": {
@@ -88,20 +88,20 @@
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 88,
-  "bets_settled": 85,
+  "bets_logged": 89,
+  "bets_settled": 88,
   "losses": 2,
-  "staked": 826.97,
-  "net": 3.03,
-  "ret_per_dollar_pct": 0.366,
-  "boot95_lower_pct": 0.292,
-  "ret_per_dollar_plus_half_cent_pct": -0.123,
+  "staked": 856.28,
+  "net": 3.72,
+  "ret_per_dollar_pct": 0.434,
+  "boot95_lower_pct": 0.365,
+  "ret_per_dollar_plus_half_cent_pct": -0.055,
   "worst_day_net": 0.7,
   "days_with_bets": 2,
   "removed_by_filter": {
-   "bets_settled": 30,
+   "bets_settled": 33,
    "losses": 0,
-   "net": 9.53
+   "net": 10.22
   }
  },
  "pass_bar": {
