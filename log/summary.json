@@ -1,26 +1,26 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-14T07:08:05Z",
+ "updated_utc": "2026-12-14T07:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 26,
- "bets_settled": 24,
+ "bets_logged": 28,
+ "bets_settled": 26,
  "losses": 1,
- "staked": 233.39,
- "net": -3.39,
- "ret_per_dollar_pct": -1.453,
- "boot95_lower_pct": -1.828,
- "ret_per_dollar_plus_half_cent_pct": -1.927,
- "worst_day_net": -3.91,
+ "staked": 252.94,
+ "net": -2.94,
+ "ret_per_dollar_pct": -1.162,
+ "boot95_lower_pct": -1.482,
+ "ret_per_dollar_plus_half_cent_pct": -1.641,
+ "worst_day_net": -3.46,
  "days_with_bets": 2,
  "span_days": 0.3,
  "bets_per_day": null,
  "by_series": {
   "KXWTI15M": {
-   "bets": 2,
+   "bets": 3,
    "losses": 0,
-   "net": 0.37,
-   "staked": 19.63,
-   "ret_per_dollar_pct": 1.885
+   "net": 0.73,
+   "staked": 29.27,
+   "ret_per_dollar_pct": 2.494
   },
   "KXNATGAS15M": {
    "bets": 2,
@@ -30,11 +30,11 @@
    "ret_per_dollar_pct": 3.842
   },
   "KXPLATINUM15M": {
-   "bets": 5,
+   "bets": 6,
    "losses": 1,
-   "net": -8.81,
-   "staked": 48.81,
-   "ret_per_dollar_pct": -18.05
+   "net": -8.72,
+   "staked": 58.72,
+   "ret_per_dollar_pct": -14.85
   },
   "KXGOLD15M": {
    "bets": 3,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 196
+  "OK": 197
  },
  "daily": {
   "2026-12-13": {
@@ -82,21 +82,21 @@
    "losses": 0
   },
   "2026-12-14": {
-   "net": -3.91,
-   "bets": 22,
+   "net": -3.46,
+   "bets": 24,
    "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 36,
-  "bets_settled": 34,
+  "bets_logged": 38,
+  "bets_settled": 36,
   "losses": 1,
-  "staked": 330.37,
-  "net": -0.37,
-  "ret_per_dollar_pct": -0.112,
-  "boot95_lower_pct": -0.355,
-  "ret_per_dollar_plus_half_cent_pct": -0.599,
-  "worst_day_net": -1.07,
+  "staked": 349.92,
+  "net": 0.08,
+  "ret_per_dollar_pct": 0.023,
+  "boot95_lower_pct": -0.193,
+  "ret_per_dollar_plus_half_cent_pct": -0.466,
+  "worst_day_net": -0.62,
   "days_with_bets": 2,
   "removed_by_filter": {
    "bets_settled": 10,
