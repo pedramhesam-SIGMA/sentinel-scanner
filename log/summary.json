@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-16T08:23:04Z",
+ "updated_utc": "2026-12-16T08:38:04Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 123,
- "bets_settled": 122,
+ "bets_settled": 123,
  "losses": 4,
- "staked": 1193.19,
- "net": -13.19,
- "ret_per_dollar_pct": -1.105,
- "boot95_lower_pct": -2.832,
- "ret_per_dollar_plus_half_cent_pct": -1.579,
- "worst_day_net": -6.35,
+ "staked": 1203.1,
+ "net": -13.1,
+ "ret_per_dollar_pct": -1.089,
+ "boot95_lower_pct": -2.661,
+ "ret_per_dollar_plus_half_cent_pct": -1.563,
+ "worst_day_net": -6.26,
  "days_with_bets": 4,
  "span_days": 2.4,
- "bets_per_day": 51.5,
+ "bets_per_day": 51.7,
  "by_series": {
   "KXWTI15M": {
    "bets": 16,
@@ -23,11 +23,11 @@
    "ret_per_dollar_pct": 2.328
   },
   "KXNATGAS15M": {
-   "bets": 18,
+   "bets": 19,
    "losses": 2,
-   "net": -15.82,
-   "staked": 175.82,
-   "ret_per_dollar_pct": -8.998
+   "net": -15.73,
+   "staked": 185.73,
+   "ret_per_dollar_pct": -8.469
   },
   "KXPLATINUM15M": {
    "bets": 20,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 393
+  "OK": 394
  },
  "daily": {
   "2026-12-13": {
@@ -92,21 +92,21 @@
    "losses": 1
   },
   "2026-12-16": {
-   "net": -6.35,
-   "bets": 19,
+   "net": -6.26,
+   "bets": 20,
    "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 256,
-  "bets_settled": 255,
+  "bets_settled": 256,
   "losses": 6,
-  "staked": 2483.21,
-  "net": 6.79,
-  "ret_per_dollar_pct": 0.273,
-  "boot95_lower_pct": -1.614,
-  "ret_per_dollar_plus_half_cent_pct": -0.21,
-  "worst_day_net": -8.08,
+  "staked": 2493.12,
+  "net": 6.88,
+  "ret_per_dollar_pct": 0.276,
+  "boot95_lower_pct": -1.56,
+  "ret_per_dollar_plus_half_cent_pct": -0.207,
+  "worst_day_net": -7.99,
   "days_with_bets": 4,
   "removed_by_filter": {
    "bets_settled": 133,
