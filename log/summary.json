@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-16T11:38:04Z",
+ "updated_utc": "2026-12-16T11:53:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 128,
- "bets_settled": 125,
+ "bets_logged": 129,
+ "bets_settled": 128,
  "losses": 4,
- "staked": 1222.68,
- "net": -12.68,
- "ret_per_dollar_pct": -1.037,
- "boot95_lower_pct": -2.261,
- "ret_per_dollar_plus_half_cent_pct": -1.512,
- "worst_day_net": -5.84,
+ "staked": 1251.95,
+ "net": -11.95,
+ "ret_per_dollar_pct": -0.955,
+ "boot95_lower_pct": -1.735,
+ "ret_per_dollar_plus_half_cent_pct": -1.43,
+ "worst_day_net": -5.79,
  "days_with_bets": 4,
  "span_days": 2.5,
- "bets_per_day": 49.9,
+ "bets_per_day": 50.9,
  "by_series": {
   "KXWTI15M": {
    "bets": 16,
@@ -30,11 +30,11 @@
    "ret_per_dollar_pct": -8.469
   },
   "KXPLATINUM15M": {
-   "bets": 20,
+   "bets": 21,
    "losses": 2,
-   "net": -16.09,
-   "staked": 196.09,
-   "ret_per_dollar_pct": -8.205
+   "net": -16.0,
+   "staked": 206.0,
+   "ret_per_dollar_pct": -7.767
   },
   "KXGOLD15M": {
    "bets": 15,
@@ -44,18 +44,18 @@
    "ret_per_dollar_pct": 2.564
   },
   "KXPALLADIUM15M": {
-   "bets": 13,
+   "bets": 14,
    "losses": 0,
-   "net": 2.07,
-   "staked": 127.93,
-   "ret_per_dollar_pct": 1.618
+   "net": 2.53,
+   "staked": 137.47,
+   "ret_per_dollar_pct": 1.84
   },
   "KXCOPPER15M": {
-   "bets": 17,
+   "bets": 18,
    "losses": 0,
-   "net": 3.72,
-   "staked": 166.28,
-   "ret_per_dollar_pct": 2.237
+   "net": 3.9,
+   "staked": 176.1,
+   "ret_per_dollar_pct": 2.215
   },
   "KXSILVER15M": {
    "bets": 13,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 406
+  "OK": 407
  },
  "daily": {
   "2026-12-13": {
@@ -92,21 +92,21 @@
    "losses": 1
   },
   "2026-12-16": {
-   "net": -5.84,
-   "bets": 22,
+   "net": -5.11,
+   "bets": 25,
    "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 265,
-  "bets_settled": 262,
+  "bets_logged": 266,
+  "bets_settled": 265,
   "losses": 6,
-  "staked": 2551.19,
-  "net": 8.81,
-  "ret_per_dollar_pct": 0.345,
-  "boot95_lower_pct": -1.02,
-  "ret_per_dollar_plus_half_cent_pct": -0.138,
-  "worst_day_net": -6.06,
+  "staked": 2580.46,
+  "net": 9.54,
+  "ret_per_dollar_pct": 0.37,
+  "boot95_lower_pct": -0.835,
+  "ret_per_dollar_plus_half_cent_pct": -0.115,
+  "worst_day_net": -5.33,
   "days_with_bets": 4,
   "removed_by_filter": {
    "bets_settled": 137,
