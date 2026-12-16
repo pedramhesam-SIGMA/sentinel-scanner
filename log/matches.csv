@@ -192,3 +192,4 @@ first_seen_utc,league,poly_slug,poly_long,poly_short,kalshi_event,kalshi_long_mk
 2026-12-15T14:30:42Z,NBA,aec-nba-lal-min-2026-12-16,Lakers,Timberwolves,KXNBAGAME-26DEC16LALMIN,KXNBAGAME-26DEC16LALMIN-LAL,KXNBAGAME-26DEC16LALMIN-MIN,4,MATCHED
 2026-12-15T15:00:11Z,NHL,aec-nhl-sj-veg-2026-12-16,San Jose Sharks,Vegas Golden Knights,,,,,NO_MATCH
 2026-12-15T15:30:11Z,CBB,aec-cbb-south-ore-2026-12-16,Southern,Oregon,,,,,NO_MATCH
+2026-12-16T11:00:10Z,CBB,aec-cbb-illst-murst-2026-12-17,Illinois State,Murray State,KXNCAAMBGAME-26DEC17ILSTMURR,KXNCAAMBGAME-26DEC17ILSTMURR-ILST,KXNCAAMBGAME-26DEC17ILSTMURR-MURR,4,MATCHED
