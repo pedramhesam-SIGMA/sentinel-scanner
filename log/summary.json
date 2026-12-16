@@ -1,23 +1,23 @@
 {
  "version": "x1-1.1",
- "updated_utc": "2026-12-16T05:42:57Z",
+ "updated_utc": "2026-12-16T05:47:58Z",
  "first_scan_utc": "2026-12-13T05:36:17Z",
- "scans": 4335,
- "scans_ok": 4335,
+ "scans": 4340,
+ "scans_ok": 4340,
  "coverage": 1.0,
- "flags": 251,
- "persisted": 90,
- "episodes": 86,
- "episodes_live": 86,
- "distinct_games": 41,
+ "flags": 252,
+ "persisted": 91,
+ "episodes": 87,
+ "episodes_live": 87,
+ "distinct_games": 42,
  "episode_days": 4,
- "paper_net_expected": 221.3,
- "paper_net_for_bar": 221.3,
+ "paper_net_expected": 223.93,
+ "paper_net_for_bar": 223.93,
  "settled": 83,
  "settled_net": 212.04,
  "mismatches": 0,
  "stuck": 0,
- "open": 3,
+ "open": 4,
  "by_league": {
   "NFL": {
    "episodes": 14,
@@ -28,8 +28,8 @@
    "net_expected": 87.23
   },
   "NBA": {
-   "episodes": 29,
-   "net_expected": 76.47
+   "episodes": 30,
+   "net_expected": 79.1
   },
   "NHL": {
    "episodes": 1,
