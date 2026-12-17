@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-17T17:53:05Z",
+ "updated_utc": "2026-12-17T18:08:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 225,
- "bets_settled": 223,
+ "bets_settled": 225,
  "losses": 5,
- "staked": 2182.7,
- "net": -2.7,
- "ret_per_dollar_pct": -0.124,
+ "staked": 2201.92,
+ "net": -1.92,
+ "ret_per_dollar_pct": -0.087,
  "boot95_lower_pct": -0.919,
- "ret_per_dollar_plus_half_cent_pct": -0.604,
+ "ret_per_dollar_plus_half_cent_pct": -0.568,
  "worst_day_net": -5.79,
  "days_with_bets": 5,
  "span_days": 3.8,
- "bets_per_day": 59.2,
+ "bets_per_day": 59.6,
  "by_series": {
   "KXWTI15M": {
    "bets": 29,
@@ -30,11 +30,11 @@
    "ret_per_dollar_pct": -4.068
   },
   "KXPLATINUM15M": {
-   "bets": 31,
+   "bets": 32,
    "losses": 2,
-   "net": -14.36,
-   "staked": 304.36,
-   "ret_per_dollar_pct": -4.718
+   "net": -13.99,
+   "staked": 313.99,
+   "ret_per_dollar_pct": -4.456
   },
   "KXGOLD15M": {
    "bets": 32,
@@ -58,11 +58,11 @@
    "ret_per_dollar_pct": 2.249
   },
   "KXSILVER15M": {
-   "bets": 27,
+   "bets": 28,
    "losses": 0,
-   "net": 6.29,
-   "staked": 263.71,
-   "ret_per_dollar_pct": 2.385
+   "net": 6.7,
+   "staked": 273.3,
+   "ret_per_dollar_pct": 2.452
   },
   "KXBRENT15M": {
    "bets": 22,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 519,
+  "OK": 520,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -98,20 +98,20 @@
    "losses": 2
   },
   "2026-12-17": {
-   "net": 9.92,
-   "bets": 54,
+   "net": 10.7,
+   "bets": 56,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 408,
-  "bets_settled": 406,
+  "bets_settled": 408,
   "losses": 7,
-  "staked": 3957.56,
-  "net": 32.44,
-  "ret_per_dollar_pct": 0.82,
+  "staked": 3976.78,
+  "net": 33.22,
+  "ret_per_dollar_pct": 0.835,
   "boot95_lower_pct": 0.117,
-  "ret_per_dollar_plus_half_cent_pct": 0.332,
+  "ret_per_dollar_plus_half_cent_pct": 0.348,
   "worst_day_net": -1.22,
   "days_with_bets": 5,
   "removed_by_filter": {
