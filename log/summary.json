@@ -1,8 +1,8 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-16T23:53:05Z",
+ "updated_utc": "2026-12-17T00:08:04Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 169,
+ "bets_logged": 170,
  "bets_settled": 169,
  "losses": 5,
  "staked": 1652.62,
@@ -13,7 +13,7 @@
  "worst_day_net": -5.79,
  "days_with_bets": 4,
  "span_days": 3.0,
- "bets_per_day": 56.0,
+ "bets_per_day": 55.8,
  "by_series": {
   "KXWTI15M": {
    "bets": 21,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 455
+  "OK": 456
  },
  "daily": {
   "2026-12-13": {
@@ -98,7 +98,7 @@
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 322,
+  "bets_logged": 324,
   "bets_settled": 322,
   "losses": 7,
   "staked": 3136.35,
