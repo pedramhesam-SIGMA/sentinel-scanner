@@ -57,6 +57,94 @@
    "notes": [
     "fire_not_configured"
    ]
+  },
+  "2026-12-07": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-08": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-09": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-10": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-11": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-14": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-15": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-16": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-17": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "fire_not_configured"
+   ]
   }
  },
  "fire": {},
@@ -67,7 +155,7 @@
   "trades": []
  },
  "positions": {},
- "seq": 30,
+ "seq": 82,
  "totals": {
   "closed_trades": 0,
   "net_dollars": "0",

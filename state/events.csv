@@ -29,3 +29,55 @@ seq,time_et,date,event,ticker,checkpoint,H,L,P,R,IBS,range_pct,decision,reason,d
 28,2026-12-03 10:34:47,2026-12-03,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA
 29,2026-12-03 10:34:47,2026-12-03,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-02 tickers=SPY/QQQ/IWM/DIA held=none
 30,2026-12-03 10:34:47,2026-12-03,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
+31,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA
+32,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA
+33,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA
+34,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA
+35,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA
+36,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-07 tickers=SPY/QQQ/IWM/DIA held=none
+37,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA
+38,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA
+39,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA
+40,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA
+41,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA
+42,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-08 tickers=SPY/QQQ/IWM/DIA held=none
+43,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA
+44,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA
+45,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA
+46,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA
+47,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA
+48,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-09 tickers=SPY/QQQ/IWM/DIA held=none
+49,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA
+50,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA
+51,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA
+52,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA
+53,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA
+54,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-10 tickers=SPY/QQQ/IWM/DIA held=none
+55,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA
+56,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA
+57,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA
+58,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA
+59,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA
+60,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-11 tickers=SPY/QQQ/IWM/DIA held=none
+61,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA
+62,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA
+63,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA
+64,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA
+65,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA
+66,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-14 tickers=SPY/QQQ/IWM/DIA held=none
+67,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA
+68,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA
+69,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA
+70,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA
+71,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA
+72,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-15 tickers=SPY/QQQ/IWM/DIA held=none
+73,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA
+74,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA
+75,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA
+76,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA
+77,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA
+78,2026-12-17 13:11:47,2026-12-17,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-16 tickers=SPY/QQQ/IWM/DIA held=none
+79,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-17 tickers=SPY/QQQ/IWM/DIA
+80,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-17 tickers=SPY/QQQ/IWM/DIA
+81,2026-12-17 13:11:47,2026-12-17,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-17 tickers=SPY/QQQ/IWM/DIA
+82,2026-12-17 13:11:47,2026-12-17,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
