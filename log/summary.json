@@ -1,9 +1,9 @@
 {
  "version": "x1-1.1",
- "updated_utc": "2026-12-17T05:05:33Z",
+ "updated_utc": "2026-12-17T05:10:33Z",
  "first_scan_utc": "2026-12-13T05:36:17Z",
- "scans": 5740,
- "scans_ok": 5740,
+ "scans": 5745,
+ "scans_ok": 5745,
  "coverage": 1.0,
  "flags": 347,
  "persisted": 124,
@@ -13,11 +13,11 @@
  "episode_days": 5,
  "paper_net_expected": 295.92,
  "paper_net_for_bar": 295.92,
- "settled": 116,
- "settled_net": 285.49,
+ "settled": 119,
+ "settled_net": 289.96,
  "mismatches": 0,
  "stuck": 0,
- "open": 4,
+ "open": 1,
  "by_league": {
   "NFL": {
    "episodes": 14,
