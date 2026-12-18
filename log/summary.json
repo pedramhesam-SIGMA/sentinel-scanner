@@ -1,26 +1,26 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-18T08:23:05Z",
+ "updated_utc": "2026-12-18T08:38:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 267,
- "bets_settled": 265,
+ "bets_logged": 268,
+ "bets_settled": 267,
  "losses": 5,
- "staked": 2592.49,
- "net": 7.51,
- "ret_per_dollar_pct": 0.29,
+ "staked": 2611.64,
+ "net": 8.36,
+ "ret_per_dollar_pct": 0.32,
  "boot95_lower_pct": -0.842,
- "ret_per_dollar_plus_half_cent_pct": -0.193,
+ "ret_per_dollar_plus_half_cent_pct": -0.163,
  "worst_day_net": -5.79,
  "days_with_bets": 6,
  "span_days": 4.4,
- "bets_per_day": 60.6,
+ "bets_per_day": 61.0,
  "by_series": {
   "KXWTI15M": {
-   "bets": 32,
+   "bets": 33,
    "losses": 0,
-   "net": 6.54,
-   "staked": 313.46,
-   "ret_per_dollar_pct": 2.086
+   "net": 6.93,
+   "staked": 323.07,
+   "ret_per_dollar_pct": 2.145
   },
   "KXNATGAS15M": {
    "bets": 35,
@@ -65,15 +65,15 @@
    "ret_per_dollar_pct": 2.51
   },
   "KXBRENT15M": {
-   "bets": 23,
+   "bets": 24,
    "losses": 0,
-   "net": 4.89,
-   "staked": 225.11,
-   "ret_per_dollar_pct": 2.172
+   "net": 5.35,
+   "staked": 234.65,
+   "ret_per_dollar_pct": 2.28
   }
  },
  "slot_status_counts": {
-  "OK": 577,
+  "OK": 578,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -103,20 +103,20 @@
    "losses": 0
   },
   "2026-12-18": {
-   "net": 3.95,
-   "bets": 18,
+   "net": 4.8,
+   "bets": 20,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 465,
-  "bets_settled": 463,
+  "bets_logged": 466,
+  "bets_settled": 465,
   "losses": 8,
-  "staked": 4513.71,
-  "net": 36.29,
-  "ret_per_dollar_pct": 0.804,
-  "boot95_lower_pct": 0.245,
-  "ret_per_dollar_plus_half_cent_pct": 0.316,
+  "staked": 4532.86,
+  "net": 37.14,
+  "ret_per_dollar_pct": 0.819,
+  "boot95_lower_pct": 0.256,
+  "ret_per_dollar_plus_half_cent_pct": 0.332,
   "worst_day_net": -1.22,
   "days_with_bets": 6,
   "removed_by_filter": {
@@ -128,7 +128,7 @@
  "pass_bar": {
   "bets_at_least_300": false,
   "span_at_least_14_days": false,
-  "ret_above_0.3pct": false,
+  "ret_above_0.3pct": true,
   "boot95_lower_above_0": false,
   "ret_positive_with_half_cent_added": false,
   "worst_day_better_than_minus_40": true,
