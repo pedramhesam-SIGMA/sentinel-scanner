@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-18T21:08:04Z",
+ "updated_utc": "2026-12-18T21:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 303,
- "bets_settled": 301,
+ "bets_logged": 304,
+ "bets_settled": 303,
  "losses": 5,
- "staked": 2943.92,
- "net": 16.08,
- "ret_per_dollar_pct": 0.546,
+ "staked": 2963.79,
+ "net": 16.21,
+ "ret_per_dollar_pct": 0.547,
  "boot95_lower_pct": -0.842,
  "ret_per_dollar_plus_half_cent_pct": 0.062,
  "worst_day_net": -5.79,
  "days_with_bets": 6,
  "span_days": 4.9,
- "bets_per_day": 61.4,
+ "bets_per_day": 61.7,
  "by_series": {
   "KXWTI15M": {
    "bets": 39,
@@ -37,11 +37,11 @@
    "ret_per_dollar_pct": -2.652
   },
   "KXGOLD15M": {
-   "bets": 41,
+   "bets": 42,
    "losses": 0,
-   "net": 9.35,
-   "staked": 400.65,
-   "ret_per_dollar_pct": 2.334
+   "net": 9.42,
+   "staked": 410.58,
+   "ret_per_dollar_pct": 2.294
   },
   "KXPALLADIUM15M": {
    "bets": 32,
@@ -58,11 +58,11 @@
    "ret_per_dollar_pct": 2.503
   },
   "KXSILVER15M": {
-   "bets": 35,
+   "bets": 36,
    "losses": 0,
-   "net": 8.67,
-   "staked": 341.33,
-   "ret_per_dollar_pct": 2.54
+   "net": 8.73,
+   "staked": 351.27,
+   "ret_per_dollar_pct": 2.485
   },
   "KXBRENT15M": {
    "bets": 29,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 628,
+  "OK": 629,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -103,20 +103,20 @@
    "losses": 0
   },
   "2026-12-18": {
-   "net": 12.52,
-   "bets": 54,
+   "net": 12.65,
+   "bets": 56,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 530,
-  "bets_settled": 528,
+  "bets_logged": 531,
+  "bets_settled": 530,
   "losses": 8,
-  "staked": 5147.27,
-  "net": 52.73,
-  "ret_per_dollar_pct": 1.024,
+  "staked": 5167.14,
+  "net": 52.86,
+  "ret_per_dollar_pct": 1.023,
   "boot95_lower_pct": 0.309,
-  "ret_per_dollar_plus_half_cent_pct": 0.536,
+  "ret_per_dollar_plus_half_cent_pct": 0.535,
   "worst_day_net": -1.22,
   "days_with_bets": 6,
   "removed_by_filter": {
