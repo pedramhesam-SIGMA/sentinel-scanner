@@ -1,0 +1,30 @@
+{
+ "version": "x1-1.2",
+ "updated_utc": "2026-12-18T04:40:05Z",
+ "first_scan_utc": "2026-12-18T04:36:01Z",
+ "scans": 5,
+ "scans_ok": 5,
+ "coverage": null,
+ "flags": 0,
+ "persisted": 0,
+ "episodes": 0,
+ "episodes_live": 0,
+ "distinct_games": 0,
+ "episode_days": 0,
+ "paper_net_expected": 0,
+ "paper_net_for_bar": 0,
+ "settled": 0,
+ "settled_net": 0,
+ "mismatches": 0,
+ "stuck": 0,
+ "open": 0,
+ "by_league": {},
+ "pass_bar": {
+  "rule": "by day 28: >= 30 episodes on >= 10 days, paper net >= $50 (standard fees; realized where settled), zero settlement mismatches and zero stuck trades, coverage >= 90%",
+  "episodes_ok": false,
+  "days_ok": false,
+  "net_ok": false,
+  "mismatch_ok": true,
+  "coverage_ok": false
+ }
+}
