@@ -36,7 +36,7 @@ After every 5 scans the optional hook LOGDIR/../commit.sh is run (the GitHub wor
 """
 import csv, datetime as dt, json, math, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 
-VERSION = "x1-1.1"
+VERSION = "x1-1.2"
 KB = "https://api.elections.kalshi.com/trade-api/v2"
 PB = "https://gateway.polymarket.us"
 LEAGUES = [  # (name, polymarket league slug, kalshi series, tie possible)
@@ -70,11 +70,11 @@ MATCH_F = ["first_seen_utc", "league", "poly_slug", "poly_long", "poly_short", "
 NEAR_F = ["utc", "league", "poly_slug", "live", "direction", "poly_leg", "poly_px10", "kalshi_leg", "kalshi_px10",
           "edge10", "edge10_rebate", "best_size", "best_net", "poly_mid", "kalshi_mid", "read_span_s", "flag"]
 OPP_F = ["utc", "league", "poly_slug", "kalshi_event", "live", "direction", "poly_leg", "kalshi_leg", "edge10",
-         "best_size", "read_span_s", "confirm_utc", "confirm_edge10", "confirm_span_s", "persist", "trade", "reason"]
+         "best_size", "read_span_s", "confirm_utc", "confirm_edge10", "confirm_span_s", "persist", "trade", "reason", "poly_cache", "poly_tt", "confirm_poly_tt"]
 TRADE_F = ["utc", "league", "poly_slug", "kalshi_event", "live", "direction", "poly_leg", "kalshi_ticker",
            "kalshi_side", "contracts", "poly_avg", "kalshi_avg", "poly_fee", "kalshi_fee", "cost", "net_expected",
            "net_expected_rebate", "game_start_utc", "poly_settle", "kalshi_result", "payout", "net", "status",
-           "settled_utc", "note"]
+           "settled_utc", "note", "poly_tt", "confirm_poly_tt"]
 
 
 def now():
@@ -92,11 +92,16 @@ def parse_t(s):
         return None
 
 
-def http(url, tries=6, agent="sentinel-x1-paper"):
+def http(url, tries=6, agent="sentinel-x1-paper", want_headers=False):
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept": "application/json"})
-            return json.load(urllib.request.urlopen(req, timeout=15))
+            req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept": "application/json",
+                                                       "Cache-Control": "no-cache"})
+            resp = urllib.request.urlopen(req, timeout=15)
+            d = json.load(resp)
+            if want_headers and isinstance(d, dict):
+                d["_headers"] = {k.lower(): v for k, v in resp.headers.items()}
+            return d
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return {"_err": "404"}
@@ -269,17 +274,38 @@ def kalshi_events(series, errs):
     return out
 
 
+def poly_book_url(slug):
+    """x1-1.2: a unique query per read. The plain URL is served from a 30-second CDN cache (found Dec 17, 2026:
+    cache HIT with a frozen book), which made stale Polymarket prices look like gaps against fresh Kalshi prices."""
+    return "%s/v1/markets/%s/book?_=%d%04d" % (PB, slug, int(time.time() * 1000), random.randint(0, 9999))
+
+
+def cached_response(headers):
+    """True when the response headers say the body came from a cache (never use such a book)."""
+    h = headers or {}
+    if str(h.get("cf-cache-status", "")).upper() in ("HIT", "STALE", "UPDATING", "REVALIDATED"):
+        return True
+    try:
+        return float(h.get("age", 0) or 0) > 1.0
+    except (TypeError, ValueError):
+        return True
+
+
 def poly_book(slug):
-    d = http("%s/v1/markets/%s/book" % (PB, slug), tries=2)
+    d = http(poly_book_url(slug), tries=2, want_headers=True)
     if "_err" in d:
         return None
+    hd = d.get("_headers") or {}
+    if cached_response(hd):
+        return {"cached": True}
     md = d.get("marketData") or {}
     bids = [(fnum(x.get("px")), fnum(x.get("qty"))) for x in md.get("bids") or []]
     offers = [(fnum(x.get("px")), fnum(x.get("qty"))) for x in md.get("offers") or []]
     bids = sorted([b for b in bids if b[0] is not None and b[1] and b[1] > 0], key=lambda x: -x[0])
     offers = sorted([o for o in offers if o[0] is not None and o[1] and o[1] > 0], key=lambda x: x[0])
     return {"buyL": offers, "buyS": [(1 - p, q) for p, q in bids], "state": md.get("state"),
-            "bid": bids[0][0] if bids else None, "ask": offers[0][0] if offers else None}
+            "bid": bids[0][0] if bids else None, "ask": offers[0][0] if offers else None,
+            "cached": False, "cache": str(hd.get("cf-cache-status", "")), "tt": str(md.get("transactTime") or "")}
 
 
 def kalshi_book(ticker):
@@ -540,6 +566,8 @@ def read_books(g, km):
     """The three books, read back to back. None if any read fails or they took more than MAX_SPAN_S."""
     t0 = time.time()
     pb = poly_book(g["slug"])
+    if pb and pb.get("cached"):
+        return None, time.time() - t0, "poly_cached"
     kl = kalshi_book(km["L"]["ticker"]) if pb else None
     ks = kalshi_book(km["S"]["ticker"]) if kl else None
     span = time.time() - t0
@@ -617,6 +645,8 @@ def scan(logdir, st, kcache):
         if rb is None:
             if why == "read_failed":
                 errs.append("book %s" % g["slug"])
+            elif why == "poly_cached":
+                errs.append("cached %s" % g["slug"])
             continue
         books += 1
         dirs, pmid, kmid, sane = evaluate(g, km, rb)
@@ -644,9 +674,9 @@ def scan(logdir, st, kcache):
                     "flag": "FLAG" if flag else ("SUSPECT" if h["edge"] >= FLAG_EDGE - EPS else "")})
             if flag:
                 flags += 1
-                pending.append((now(), time.time(), g, ke, km, d, h, span))
+                pending.append((now(), time.time(), g, ke, km, d, h, span, (rb[0].get("cache", ""), rb[0].get("tt", ""))))
     # confirm all flags together, 10 s after each was seen
-    for ft, ft_s, g, ke, km, d, h, span in pending:
+    for ft, ft_s, g, ke, km, d, h, span, ptt in pending:
         time.sleep(max(0, CONFIRM_S - (time.time() - ft_s)))
         rb2, span2, why2 = read_books(g, km)
         c10 = best = None
@@ -675,7 +705,8 @@ def scan(logdir, st, kcache):
             "kalshi_leg": "%s %s" % (km[d["kteam"]]["ticker"], d["kside"]), "edge10": r4(h["edge"]),
             "best_size": d["best"]["c"] if d["best"] else "", "read_span_s": "%.2f" % span,
             "confirm_utc": iso(now()), "confirm_edge10": r4(c10["edge"]) if c10 else "",
-            "confirm_span_s": "%.2f" % span2, "persist": int(ok), "trade": int(new_ep), "reason": reason})
+            "confirm_span_s": "%.2f" % span2, "persist": int(ok), "trade": int(new_ep), "reason": reason,
+            "poly_cache": ptt[0], "poly_tt": ptt[1], "confirm_poly_tt": rb2[0].get("tt", "") if rb2 else ""})
         if new_ep:
             trades += 1
             append(os.path.join(logdir, "trades.csv"), TRADE_F, {
@@ -685,7 +716,8 @@ def scan(logdir, st, kcache):
                 "poly_avg": r4(best["pa"]), "kalshi_avg": r4(best["ka"]), "poly_fee": "%.2f" % best["pf"],
                 "kalshi_fee": "%.2f" % best["kf"], "cost": "%.4f" % best["cost"],
                 "net_expected": "%.4f" % best["net"], "net_expected_rebate": "%.4f" % (best["edge_r"] * best["c"]),
-                "game_start_utc": iso(g["start"]), "status": "OPEN"})
+                "game_start_utc": iso(g["start"]), "status": "OPEN", "poly_tt": ptt[1],
+                "confirm_poly_tt": rb2[0].get("tt", "") if rb2 else ""})
     status = "OK" if not errs else ("PARTIAL" if pgs else "ERROR")
     row = {"scan_utc": iso(t), "status": status, "secs": "%.1f" % (time.time() - t0), "poly_games": len(pgs),
            "kalshi_events": sum(len(v) for v in kev.values()), "matched": len(matched), "unmatched": unmatched,

@@ -35,6 +35,22 @@ check("hedge net", abs(h["net"] - (10 * 0.03 - 0.17 - 0.18)) < 1e-9)
 check("hedge edge", abs(h["edge"] - h["net"] / 10) < 1e-12)
 check("hedge thin", x.hedge([(0.45, 5)], [(0.52, 50)], 10) is None)
 
+# x1-1.2: cached Polymarket books are refused and every read uses a unique URL
+check("cache HIT refused", x.cached_response({"cf-cache-status": "HIT", "age": "19"}))
+check("cache MISS accepted", not x.cached_response({"cf-cache-status": "MISS"}))
+check("cache DYNAMIC accepted", not x.cached_response({"cf-cache-status": "DYNAMIC"}))
+check("old age refused", x.cached_response({"age": "12"}))
+check("bad age refused", x.cached_response({"age": "x"}))
+check("no headers accepted", not x.cached_response({}))
+_u1, _u2 = x.poly_book_url("aec-nba-a-b-2026-12-17"), x.poly_book_url("aec-nba-a-b-2026-12-17")
+check("book url unique", _u1 != _u2 and "?_=" in _u1)
+_orig = x.http
+x.http = lambda url, tries=6, agent="", want_headers=False: {"marketData": {"bids": [{"px": {"value": "0.40"}, "qty": "5"}], "offers": []}, "_headers": {"cf-cache-status": "HIT"}}
+check("poly_book flags cached", x.poly_book("s") == {"cached": True})
+check("read_books drops cached", x.read_books({"slug": "s"}, {"L": {"ticker": "a"}, "S": {"ticker": "b"}})[2] == "poly_cached")
+x.http = _orig
+check("opps logs snapshot time", "poly_tt" in x.OPP_F and "confirm_poly_tt" in x.TRADE_F)
+
 # names and codes
 check("code match", x.team_score(["Tampa Bay Buccaneers"], "tb", "Tampa Bay", "TB") == 2)
 check("prefix with mascot", x.team_score(["Nashville Predators", "Predators"], "nas", "Nashville", "NSH", "Predators") == 2)
