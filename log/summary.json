@@ -1,10 +1,10 @@
 {
  "version": "x1-1.2",
- "updated_utc": "2026-12-18T05:05:05Z",
+ "updated_utc": "2026-12-18T05:10:05Z",
  "first_scan_utc": "2026-12-18T04:36:01Z",
- "scans": 30,
- "scans_ok": 30,
- "coverage": null,
+ "scans": 35,
+ "scans_ok": 35,
+ "coverage": 1.0,
  "flags": 0,
  "persisted": 0,
  "episodes": 0,
@@ -25,6 +25,6 @@
   "days_ok": false,
   "net_ok": false,
   "mismatch_ok": true,
-  "coverage_ok": false
+  "coverage_ok": true
  }
 }
