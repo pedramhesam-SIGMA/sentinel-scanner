@@ -1,15 +1,15 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-18T15:53:04Z",
+ "updated_utc": "2026-12-18T16:08:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 294,
- "bets_settled": 293,
+ "bets_settled": 294,
  "losses": 5,
- "staked": 2866.36,
- "net": 13.64,
- "ret_per_dollar_pct": 0.476,
+ "staked": 2875.9,
+ "net": 14.1,
+ "ret_per_dollar_pct": 0.49,
  "boot95_lower_pct": -0.842,
- "ret_per_dollar_plus_half_cent_pct": -0.008,
+ "ret_per_dollar_plus_half_cent_pct": 0.006,
  "worst_day_net": -5.79,
  "days_with_bets": 6,
  "span_days": 4.7,
@@ -44,11 +44,11 @@
    "ret_per_dollar_pct": 2.352
   },
   "KXPALLADIUM15M": {
-   "bets": 31,
+   "bets": 32,
    "losses": 1,
-   "net": -4.48,
-   "staked": 304.48,
-   "ret_per_dollar_pct": -1.471
+   "net": -4.02,
+   "staked": 314.02,
+   "ret_per_dollar_pct": -1.28
   },
   "KXCOPPER15M": {
    "bets": 36,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 607,
+  "OK": 608,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -103,26 +103,26 @@
    "losses": 0
   },
   "2026-12-18": {
-   "net": 10.08,
-   "bets": 46,
+   "net": 10.54,
+   "bets": 47,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 507,
-  "bets_settled": 503,
+  "bets_logged": 508,
+  "bets_settled": 507,
   "losses": 8,
-  "staked": 4904.36,
-  "net": 45.64,
-  "ret_per_dollar_pct": 0.931,
+  "staked": 4943.12,
+  "net": 46.88,
+  "ret_per_dollar_pct": 0.948,
   "boot95_lower_pct": 0.309,
-  "ret_per_dollar_plus_half_cent_pct": 0.443,
+  "ret_per_dollar_plus_half_cent_pct": 0.46,
   "worst_day_net": -1.22,
   "days_with_bets": 6,
   "removed_by_filter": {
-   "bets_settled": 210,
+   "bets_settled": 213,
    "losses": 3,
-   "net": 32.0
+   "net": 32.78
   }
  },
  "pass_bar": {
@@ -130,7 +130,7 @@
   "span_at_least_14_days": false,
   "ret_above_0.3pct": true,
   "boot95_lower_above_0": false,
-  "ret_positive_with_half_cent_added": false,
+  "ret_positive_with_half_cent_added": true,
   "worst_day_better_than_minus_40": true,
   "fee_type": "quadratic (taker only), multiplier 1, as in P15-1",
   "ALL_PASS": false
