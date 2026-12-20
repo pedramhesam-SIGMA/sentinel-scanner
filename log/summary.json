@@ -1,0 +1,24 @@
+{
+ "version": "hr8-1.0",
+ "updated_utc": "2026-12-20T19:37:04Z",
+ "rows": 9,
+ "ok_rows": 9,
+ "slots": 1,
+ "first": "2026-12-20T19:45:00Z",
+ "BASE": {
+  "bets": 0,
+  "wins": 0,
+  "net": 0.0,
+  "cost": 0.0,
+  "per_dollar_pct": null,
+  "days": 0
+ },
+ "MODEL": {
+  "bets": 0,
+  "wins": 0,
+  "net": 0.0,
+  "cost": 0.0,
+  "per_dollar_pct": null,
+  "days": 0
+ }
+}
