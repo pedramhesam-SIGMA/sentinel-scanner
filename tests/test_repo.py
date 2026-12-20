@@ -67,7 +67,7 @@ class RepoTests(unittest.TestCase):
             self.assertNotIn("routines/trig_", text, path)
 
     def test_standard_library_only(self):
-        allowed = set(sys.stdlib_module_names) | {"scanner", "tests", "hr8_paper"}
+        allowed = set(sys.stdlib_module_names) | {"scanner", "tests", "hr8_paper", "f3_paper", "p15_paper", "x1_paper"}
         for path in repo_files():
             if not path.endswith(".py"):
                 continue
