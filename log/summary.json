@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-21T18:53:04Z",
+ "updated_utc": "2026-12-21T19:08:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 359,
- "bets_settled": 357,
+ "bets_logged": 361,
+ "bets_settled": 359,
  "losses": 6,
- "staked": 3490.53,
- "net": 19.47,
- "ret_per_dollar_pct": 0.558,
+ "staked": 3510.25,
+ "net": 19.75,
+ "ret_per_dollar_pct": 0.563,
  "boot95_lower_pct": -0.588,
- "ret_per_dollar_plus_half_cent_pct": 0.071,
+ "ret_per_dollar_plus_half_cent_pct": 0.077,
  "worst_day_net": -5.79,
  "days_with_bets": 8,
  "span_days": 7.8,
- "bets_per_day": 45.7,
+ "bets_per_day": 45.9,
  "by_series": {
   "KXWTI15M": {
    "bets": 46,
@@ -37,11 +37,11 @@
    "ret_per_dollar_pct": -2.198
   },
   "KXGOLD15M": {
-   "bets": 49,
+   "bets": 50,
    "losses": 0,
-   "net": 10.76,
-   "staked": 479.24,
-   "ret_per_dollar_pct": 2.245
+   "net": 10.91,
+   "staked": 489.09,
+   "ret_per_dollar_pct": 2.231
   },
   "KXPALLADIUM15M": {
    "bets": 40,
@@ -58,11 +58,11 @@
    "ret_per_dollar_pct": 2.433
   },
   "KXSILVER15M": {
-   "bets": 41,
+   "bets": 42,
    "losses": 0,
-   "net": 10.33,
-   "staked": 399.67,
-   "ret_per_dollar_pct": 2.585
+   "net": 10.46,
+   "staked": 409.54,
+   "ret_per_dollar_pct": 2.554
   },
   "KXBRENT15M": {
    "bets": 35,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 907,
+  "OK": 908,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -113,20 +113,20 @@
    "losses": 0
   },
   "2026-12-21": {
-   "net": 11.91,
-   "bets": 49,
+   "net": 12.19,
+   "bets": 51,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 602,
-  "bets_settled": 600,
+  "bets_logged": 604,
+  "bets_settled": 602,
   "losses": 9,
-  "staked": 5848.27,
-  "net": 61.73,
-  "ret_per_dollar_pct": 1.056,
+  "staked": 5867.99,
+  "net": 62.01,
+  "ret_per_dollar_pct": 1.057,
   "boot95_lower_pct": 0.473,
-  "ret_per_dollar_plus_half_cent_pct": 0.566,
+  "ret_per_dollar_plus_half_cent_pct": 0.567,
   "worst_day_net": -1.22,
   "days_with_bets": 8,
   "removed_by_filter": {
