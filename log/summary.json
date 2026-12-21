@@ -1,15 +1,15 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-21T11:08:05Z",
+ "updated_utc": "2026-12-21T11:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 345,
- "bets_settled": 344,
+ "bets_settled": 345,
  "losses": 6,
- "staked": 3363.8,
- "net": 16.2,
- "ret_per_dollar_pct": 0.482,
+ "staked": 3373.62,
+ "net": 16.38,
+ "ret_per_dollar_pct": 0.486,
  "boot95_lower_pct": -0.594,
- "ret_per_dollar_plus_half_cent_pct": -0.004,
+ "ret_per_dollar_plus_half_cent_pct": 0.0,
  "worst_day_net": -5.79,
  "days_with_bets": 8,
  "span_days": 7.5,
@@ -51,11 +51,11 @@
    "ret_per_dollar_pct": -1.01
   },
   "KXCOPPER15M": {
-   "bets": 47,
+   "bets": 48,
    "losses": 0,
-   "net": 11.28,
-   "staked": 458.72,
-   "ret_per_dollar_pct": 2.459
+   "net": 11.46,
+   "staked": 468.54,
+   "ret_per_dollar_pct": 2.446
   },
   "KXSILVER15M": {
    "bets": 40,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 876,
+  "OK": 877,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -113,26 +113,26 @@
    "losses": 0
   },
   "2026-12-21": {
-   "net": 8.64,
-   "bets": 36,
+   "net": 8.82,
+   "bets": 37,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 587,
-  "bets_settled": 585,
+  "bets_settled": 587,
   "losses": 9,
-  "staked": 5701.9,
-  "net": 58.1,
-  "ret_per_dollar_pct": 1.019,
+  "staked": 5721.54,
+  "net": 58.46,
+  "ret_per_dollar_pct": 1.022,
   "boot95_lower_pct": 0.451,
-  "ret_per_dollar_plus_half_cent_pct": 0.53,
+  "ret_per_dollar_plus_half_cent_pct": 0.533,
   "worst_day_net": -1.22,
   "days_with_bets": 8,
   "removed_by_filter": {
-   "bets_settled": 241,
+   "bets_settled": 242,
    "losses": 3,
-   "net": 41.9
+   "net": 42.08
   }
  },
  "pass_bar": {
@@ -140,7 +140,7 @@
   "span_at_least_14_days": false,
   "ret_above_0.3pct": true,
   "boot95_lower_above_0": false,
-  "ret_positive_with_half_cent_added": false,
+  "ret_positive_with_half_cent_added": true,
   "worst_day_better_than_minus_40": true,
   "fee_type": "quadratic (taker only), multiplier 1, as in P15-1",
   "ALL_PASS": false
