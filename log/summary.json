@@ -1,26 +1,26 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-21T09:53:04Z",
+ "updated_utc": "2026-12-21T10:08:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 342,
- "bets_settled": 340,
+ "bets_logged": 343,
+ "bets_settled": 342,
  "losses": 6,
- "staked": 3325.15,
- "net": 14.85,
- "ret_per_dollar_pct": 0.447,
- "boot95_lower_pct": -0.603,
- "ret_per_dollar_plus_half_cent_pct": -0.039,
+ "staked": 3344.44,
+ "net": 15.56,
+ "ret_per_dollar_pct": 0.465,
+ "boot95_lower_pct": -0.595,
+ "ret_per_dollar_plus_half_cent_pct": -0.02,
  "worst_day_net": -5.79,
  "days_with_bets": 8,
  "span_days": 7.4,
- "bets_per_day": 45.7,
+ "bets_per_day": 45.9,
  "by_series": {
   "KXWTI15M": {
-   "bets": 44,
+   "bets": 45,
    "losses": 1,
-   "net": -0.65,
-   "staked": 430.65,
-   "ret_per_dollar_pct": -0.151
+   "net": -0.21,
+   "staked": 440.21,
+   "ret_per_dollar_pct": -0.048
   },
   "KXNATGAS15M": {
    "bets": 47,
@@ -65,15 +65,15 @@
    "ret_per_dollar_pct": 2.53
   },
   "KXBRENT15M": {
-   "bets": 33,
+   "bets": 34,
    "losses": 0,
-   "net": 7.81,
-   "staked": 322.19,
-   "ret_per_dollar_pct": 2.424
+   "net": 8.08,
+   "staked": 331.92,
+   "ret_per_dollar_pct": 2.434
   }
  },
  "slot_status_counts": {
-  "OK": 871,
+  "OK": 872,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -113,26 +113,26 @@
    "losses": 0
   },
   "2026-12-21": {
-   "net": 7.29,
-   "bets": 32,
+   "net": 8.0,
+   "bets": 34,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 581,
-  "bets_settled": 577,
+  "bets_logged": 582,
+  "bets_settled": 581,
   "losses": 9,
-  "staked": 5624.62,
-  "net": 55.38,
-  "ret_per_dollar_pct": 0.985,
-  "boot95_lower_pct": 0.436,
-  "ret_per_dollar_plus_half_cent_pct": 0.495,
+  "staked": 5663.27,
+  "net": 56.73,
+  "ret_per_dollar_pct": 1.002,
+  "boot95_lower_pct": 0.447,
+  "ret_per_dollar_plus_half_cent_pct": 0.513,
   "worst_day_net": -1.22,
   "days_with_bets": 8,
   "removed_by_filter": {
-   "bets_settled": 237,
+   "bets_settled": 239,
    "losses": 3,
-   "net": 40.53
+   "net": 41.17
   }
  },
  "pass_bar": {
