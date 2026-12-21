@@ -1,26 +1,26 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-21T19:08:05Z",
+ "updated_utc": "2026-12-21T19:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 361,
- "bets_settled": 359,
- "losses": 6,
- "staked": 3510.25,
- "net": 19.75,
- "ret_per_dollar_pct": 0.563,
- "boot95_lower_pct": -0.588,
- "ret_per_dollar_plus_half_cent_pct": 0.077,
+ "bets_settled": 361,
+ "losses": 7,
+ "staked": 3529.93,
+ "net": 10.07,
+ "ret_per_dollar_pct": 0.285,
+ "boot95_lower_pct": -0.637,
+ "ret_per_dollar_plus_half_cent_pct": -0.199,
  "worst_day_net": -5.79,
  "days_with_bets": 8,
  "span_days": 7.8,
- "bets_per_day": 45.9,
+ "bets_per_day": 46.1,
  "by_series": {
   "KXWTI15M": {
-   "bets": 46,
+   "bets": 47,
    "losses": 1,
-   "net": 0.19,
-   "staked": 449.81,
-   "ret_per_dollar_pct": 0.042
+   "net": 0.33,
+   "staked": 459.67,
+   "ret_per_dollar_pct": 0.072
   },
   "KXNATGAS15M": {
    "bets": 49,
@@ -65,15 +65,15 @@
    "ret_per_dollar_pct": 2.554
   },
   "KXBRENT15M": {
-   "bets": 35,
-   "losses": 0,
-   "net": 8.45,
-   "staked": 341.55,
-   "ret_per_dollar_pct": 2.474
+   "bets": 36,
+   "losses": 1,
+   "net": -1.37,
+   "staked": 351.37,
+   "ret_per_dollar_pct": -0.39
   }
  },
  "slot_status_counts": {
-  "OK": 908,
+  "OK": 909,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -113,20 +113,20 @@
    "losses": 0
   },
   "2026-12-21": {
-   "net": 12.19,
-   "bets": 51,
-   "losses": 0
+   "net": 2.51,
+   "bets": 53,
+   "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 604,
-  "bets_settled": 602,
-  "losses": 9,
-  "staked": 5867.99,
-  "net": 62.01,
-  "ret_per_dollar_pct": 1.057,
-  "boot95_lower_pct": 0.473,
-  "ret_per_dollar_plus_half_cent_pct": 0.567,
+  "bets_settled": 604,
+  "losses": 10,
+  "staked": 5887.67,
+  "net": 52.33,
+  "ret_per_dollar_pct": 0.889,
+  "boot95_lower_pct": 0.391,
+  "ret_per_dollar_plus_half_cent_pct": 0.4,
   "worst_day_net": -1.22,
   "days_with_bets": 8,
   "removed_by_filter": {
@@ -138,9 +138,9 @@
  "pass_bar": {
   "bets_at_least_300": true,
   "span_at_least_14_days": false,
-  "ret_above_0.3pct": true,
+  "ret_above_0.3pct": false,
   "boot95_lower_above_0": false,
-  "ret_positive_with_half_cent_added": true,
+  "ret_positive_with_half_cent_added": false,
   "worst_day_better_than_minus_40": true,
   "fee_type": "quadratic (taker only), multiplier 1, as in P15-1",
   "ALL_PASS": false
