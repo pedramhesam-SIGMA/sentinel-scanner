@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-21T01:53:05Z",
+ "updated_utc": "2026-12-21T02:08:04Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 315,
- "bets_settled": 314,
+ "bets_logged": 320,
+ "bets_settled": 315,
  "losses": 6,
- "staked": 3070.93,
- "net": 9.07,
- "ret_per_dollar_pct": 0.295,
- "boot95_lower_pct": -0.73,
- "ret_per_dollar_plus_half_cent_pct": -0.189,
+ "staked": 3080.75,
+ "net": 9.25,
+ "ret_per_dollar_pct": 0.3,
+ "boot95_lower_pct": -0.724,
+ "ret_per_dollar_plus_half_cent_pct": -0.184,
  "worst_day_net": -5.79,
  "days_with_bets": 8,
  "span_days": 7.1,
- "bets_per_day": 44.2,
+ "bets_per_day": 44.3,
  "by_series": {
   "KXWTI15M": {
    "bets": 40,
@@ -51,11 +51,11 @@
    "ret_per_dollar_pct": -1.28
   },
   "KXCOPPER15M": {
-   "bets": 42,
+   "bets": 43,
    "losses": 0,
-   "net": 10.19,
-   "staked": 409.81,
-   "ret_per_dollar_pct": 2.487
+   "net": 10.37,
+   "staked": 419.63,
+   "ret_per_dollar_pct": 2.471
   },
   "KXSILVER15M": {
    "bets": 36,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 839,
+  "OK": 840,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -113,20 +113,20 @@
    "losses": 0
   },
   "2026-12-21": {
-   "net": 1.51,
-   "bets": 6,
+   "net": 1.69,
+   "bets": 7,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 548,
-  "bets_settled": 547,
+  "bets_logged": 553,
+  "bets_settled": 548,
   "losses": 9,
-  "staked": 5332.12,
-  "net": 47.88,
-  "ret_per_dollar_pct": 0.898,
-  "boot95_lower_pct": 0.367,
-  "ret_per_dollar_plus_half_cent_pct": 0.41,
+  "staked": 5341.94,
+  "net": 48.06,
+  "ret_per_dollar_pct": 0.9,
+  "boot95_lower_pct": 0.369,
+  "ret_per_dollar_plus_half_cent_pct": 0.411,
   "worst_day_net": -1.22,
   "days_with_bets": 8,
   "removed_by_filter": {
@@ -138,7 +138,7 @@
  "pass_bar": {
   "bets_at_least_300": true,
   "span_at_least_14_days": false,
-  "ret_above_0.3pct": false,
+  "ret_above_0.3pct": true,
   "boot95_lower_above_0": false,
   "ret_positive_with_half_cent_added": false,
   "worst_day_better_than_minus_40": true,
