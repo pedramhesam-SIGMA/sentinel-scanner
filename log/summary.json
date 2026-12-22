@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-22T06:53:05Z",
+ "updated_utc": "2026-12-22T07:08:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 383,
- "bets_settled": 381,
+ "bets_logged": 384,
+ "bets_settled": 383,
  "losses": 8,
- "staked": 3725.34,
- "net": 4.66,
- "ret_per_dollar_pct": 0.125,
- "boot95_lower_pct": -0.758,
- "ret_per_dollar_plus_half_cent_pct": -0.358,
+ "staked": 3744.51,
+ "net": 5.49,
+ "ret_per_dollar_pct": 0.147,
+ "boot95_lower_pct": -0.743,
+ "ret_per_dollar_plus_half_cent_pct": -0.337,
  "worst_day_net": -5.79,
  "days_with_bets": 9,
  "span_days": 8.3,
- "bets_per_day": 45.9,
+ "bets_per_day": 46.0,
  "by_series": {
   "KXWTI15M": {
    "bets": 47,
@@ -44,18 +44,18 @@
    "ret_per_dollar_pct": 2.287
   },
   "KXPALLADIUM15M": {
-   "bets": 40,
+   "bets": 41,
    "losses": 1,
-   "net": -2.56,
-   "staked": 392.56,
-   "ret_per_dollar_pct": -0.652
+   "net": -2.1,
+   "staked": 402.1,
+   "ret_per_dollar_pct": -0.522
   },
   "KXCOPPER15M": {
-   "bets": 51,
+   "bets": 52,
    "losses": 0,
-   "net": 12.09,
-   "staked": 497.91,
-   "ret_per_dollar_pct": 2.428
+   "net": 12.46,
+   "staked": 507.54,
+   "ret_per_dollar_pct": 2.455
   },
   "KXSILVER15M": {
    "bets": 44,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 955,
+  "OK": 956,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -118,20 +118,20 @@
    "losses": 2
   },
   "2026-12-22": {
-   "net": 2.69,
-   "bets": 12,
+   "net": 3.52,
+   "bets": 14,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 646,
-  "bets_settled": 644,
+  "bets_logged": 648,
+  "bets_settled": 646,
   "losses": 12,
-  "staked": 6276.88,
-  "net": 43.12,
-  "ret_per_dollar_pct": 0.687,
-  "boot95_lower_pct": -0.01,
-  "ret_per_dollar_plus_half_cent_pct": 0.199,
+  "staked": 6296.05,
+  "net": 43.95,
+  "ret_per_dollar_pct": 0.698,
+  "boot95_lower_pct": 0.002,
+  "ret_per_dollar_plus_half_cent_pct": 0.21,
   "worst_day_net": -8.62,
   "days_with_bets": 9,
   "removed_by_filter": {
