@@ -1,9 +1,9 @@
 {
  "version": "x1-1.2",
- "updated_utc": "2026-12-22T21:49:42Z",
+ "updated_utc": "2026-12-22T21:54:42Z",
  "first_scan_utc": "2026-12-18T04:36:01Z",
- "scans": 6804,
- "scans_ok": 6804,
+ "scans": 6809,
+ "scans_ok": 6809,
  "coverage": 1.0,
  "flags": 25,
  "persisted": 1,
@@ -13,11 +13,11 @@
  "episode_days": 1,
  "paper_net_expected": 1.25,
  "paper_net_for_bar": 1.25,
- "settled": 0,
- "settled_net": 0,
+ "settled": 1,
+ "settled_net": 1.25,
  "mismatches": 0,
  "stuck": 0,
- "open": 1,
+ "open": 0,
  "by_league": {
   "CBB": {
    "episodes": 1,
