@@ -1,9 +1,9 @@
 {
  "version": "hr8-1.0",
- "updated_utc": "2026-12-23T07:22:04Z",
- "rows": 2160,
- "ok_rows": 2160,
- "slots": 240,
+ "updated_utc": "2026-12-23T07:37:03Z",
+ "rows": 2169,
+ "ok_rows": 2169,
+ "slots": 241,
  "first": "2026-12-20T19:45:00Z",
  "BASE": {
   "bets": 427,
