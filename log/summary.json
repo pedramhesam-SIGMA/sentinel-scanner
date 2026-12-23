@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-23T21:08:04Z",
+ "updated_utc": "2026-12-23T21:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 486,
- "bets_settled": 484,
+ "bets_settled": 486,
  "losses": 10,
- "staked": 4733.66,
- "net": 6.34,
- "ret_per_dollar_pct": 0.134,
- "boot95_lower_pct": -0.584,
- "ret_per_dollar_plus_half_cent_pct": -0.349,
+ "staked": 4753.2,
+ "net": 6.8,
+ "ret_per_dollar_pct": 0.143,
+ "boot95_lower_pct": -0.578,
+ "ret_per_dollar_plus_half_cent_pct": -0.34,
  "worst_day_net": -5.79,
  "days_with_bets": 10,
  "span_days": 9.9,
- "bets_per_day": 48.9,
+ "bets_per_day": 49.0,
  "by_series": {
   "KXWTI15M": {
    "bets": 67,
@@ -44,18 +44,18 @@
    "ret_per_dollar_pct": 2.232
   },
   "KXPALLADIUM15M": {
-   "bets": 49,
+   "bets": 50,
    "losses": 1,
-   "net": -0.57,
-   "staked": 480.57,
-   "ret_per_dollar_pct": -0.119
+   "net": -0.48,
+   "staked": 490.48,
+   "ret_per_dollar_pct": -0.098
   },
   "KXCOPPER15M": {
-   "bets": 62,
+   "bets": 63,
    "losses": 1,
-   "net": 4.91,
-   "staked": 605.09,
-   "ret_per_dollar_pct": 0.811
+   "net": 5.28,
+   "staked": 614.72,
+   "ret_per_dollar_pct": 0.859
   },
   "KXSILVER15M": {
    "bets": 57,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 1108,
+  "OK": 1109,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -123,26 +123,26 @@
    "losses": 1
   },
   "2026-12-23": {
-   "net": 1.46,
-   "bets": 56,
+   "net": 1.92,
+   "bets": 58,
    "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 818,
-  "bets_settled": 815,
+  "bets_logged": 820,
+  "bets_settled": 818,
   "losses": 15,
-  "staked": 7945.21,
-  "net": 54.79,
-  "ret_per_dollar_pct": 0.69,
-  "boot95_lower_pct": 0.105,
-  "ret_per_dollar_plus_half_cent_pct": 0.202,
+  "staked": 7974.38,
+  "net": 55.62,
+  "ret_per_dollar_pct": 0.697,
+  "boot95_lower_pct": 0.116,
+  "ret_per_dollar_plus_half_cent_pct": 0.21,
   "worst_day_net": -8.62,
   "days_with_bets": 10,
   "removed_by_filter": {
-   "bets_settled": 331,
+   "bets_settled": 332,
    "losses": 5,
-   "net": 48.45
+   "net": 48.82
   }
  },
  "pass_bar": {
