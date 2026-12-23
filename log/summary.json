@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-23T20:38:05Z",
+ "updated_utc": "2026-12-23T20:53:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 484,
- "bets_settled": 482,
- "losses": 9,
- "staked": 4714.52,
- "net": 15.48,
- "ret_per_dollar_pct": 0.328,
- "boot95_lower_pct": -0.539,
- "ret_per_dollar_plus_half_cent_pct": -0.156,
+ "bets_settled": 484,
+ "losses": 10,
+ "staked": 4733.66,
+ "net": 6.34,
+ "ret_per_dollar_pct": 0.134,
+ "boot95_lower_pct": -0.584,
+ "ret_per_dollar_plus_half_cent_pct": -0.349,
  "worst_day_net": -5.79,
  "days_with_bets": 10,
  "span_days": 9.9,
- "bets_per_day": 48.8,
+ "bets_per_day": 48.9,
  "by_series": {
   "KXWTI15M": {
    "bets": 67,
@@ -51,18 +51,18 @@
    "ret_per_dollar_pct": -0.119
   },
   "KXCOPPER15M": {
-   "bets": 61,
-   "losses": 0,
-   "net": 14.45,
-   "staked": 595.55,
-   "ret_per_dollar_pct": 2.426
+   "bets": 62,
+   "losses": 1,
+   "net": 4.91,
+   "staked": 605.09,
+   "ret_per_dollar_pct": 0.811
   },
   "KXSILVER15M": {
-   "bets": 56,
+   "bets": 57,
    "losses": 1,
-   "net": 3.84,
-   "staked": 546.16,
-   "ret_per_dollar_pct": 0.703
+   "net": 4.24,
+   "staked": 555.76,
+   "ret_per_dollar_pct": 0.763
   },
   "KXBRENT15M": {
    "bets": 56,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 1106,
+  "OK": 1107,
   "SKIP_MAINT": 8
  },
  "daily": {
@@ -123,20 +123,20 @@
    "losses": 1
   },
   "2026-12-23": {
-   "net": 10.6,
-   "bets": 54,
-   "losses": 0
+   "net": 1.46,
+   "bets": 56,
+   "losses": 1
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 813,
-  "bets_settled": 811,
-  "losses": 14,
-  "staked": 7906.55,
-  "net": 63.45,
-  "ret_per_dollar_pct": 0.802,
-  "boot95_lower_pct": 0.201,
-  "ret_per_dollar_plus_half_cent_pct": 0.315,
+  "bets_logged": 815,
+  "bets_settled": 813,
+  "losses": 15,
+  "staked": 7925.69,
+  "net": 54.31,
+  "ret_per_dollar_pct": 0.685,
+  "boot95_lower_pct": 0.1,
+  "ret_per_dollar_plus_half_cent_pct": 0.198,
   "worst_day_net": -8.62,
   "days_with_bets": 10,
   "removed_by_filter": {
@@ -148,7 +148,7 @@
  "pass_bar": {
   "bets_at_least_300": true,
   "span_at_least_14_days": false,
-  "ret_above_0.3pct": true,
+  "ret_above_0.3pct": false,
   "boot95_lower_above_0": false,
   "ret_positive_with_half_cent_added": false,
   "worst_day_better_than_minus_40": true,
