@@ -1,8 +1,8 @@
 {
  "version": "p15-1.1",
- "updated_utc": "2026-12-24T12:10:07Z",
+ "updated_utc": "2026-12-24T12:25:07Z",
  "rule": "P15-1, doc 123c section 3; paper only",
- "bets_logged": 3567,
+ "bets_logged": 3568,
  "bets_settled": 3567,
  "losses": 26,
  "staked": 35335.42,
@@ -30,7 +30,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 2246,
+  "OK": 2247,
   "SKIP_MAINT": 32
  },
  "daily": {
