@@ -109,3 +109,4 @@ seq,time_et,date,event,ticker,checkpoint,H,L,P,R,IBS,range_pct,decision,reason,d
 108,2026-12-23 14:26:52,2026-12-23,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-23 tickers=SPY/QQQ/IWM/DIA
 109,2026-12-23 14:26:52,2026-12-23,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-23 tickers=SPY/QQQ/IWM/DIA
 110,2026-12-23 14:26:52,2026-12-23,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
+111,2026-12-24 14:22:00,2026-12-24,"half day, no action",,,,,,,,,skipped,half day,
