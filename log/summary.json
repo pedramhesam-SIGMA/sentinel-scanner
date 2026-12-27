@@ -1,10 +1,10 @@
 {
  "version": "x1-1.2",
- "updated_utc": "2026-12-27T02:30:11Z",
+ "updated_utc": "2026-12-27T02:37:41Z",
  "first_scan_utc": "2026-12-18T04:36:01Z",
- "scans": 12824,
+ "scans": 12829,
  "scans_ok": 12763,
- "coverage": 0.9944543733682267,
+ "coverage": 0.993874019221679,
  "flags": 36,
  "persisted": 1,
  "episodes": 1,
