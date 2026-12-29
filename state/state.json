@@ -187,12 +187,34 @@
     "missed_cp:12:00",
     "missed_cp:13:00",
     "missed_cp:14:00",
-    "fire_not_configured"
+    "fire_not_configured",
+    "missed_cp:15:00",
+    "missed_exit"
    ]
   },
   "2026-12-24": {
    "notes": [
     "half_day"
+   ]
+  },
+  "2026-12-28": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "missed_exit"
+   ]
+  },
+  "2026-12-29": {
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
+    "missed_cp:15:00",
+    "fire_not_configured"
    ]
   }
  },
@@ -204,7 +226,7 @@
   "trades": []
  },
  "positions": {},
- "seq": 111,
+ "seq": 125,
  "totals": {
   "closed_trades": 0,
   "net_dollars": "0",
