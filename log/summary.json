@@ -1,8 +1,8 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-29T08:23:04Z",
+ "updated_utc": "2026-12-29T08:38:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
- "bets_logged": 611,
+ "bets_logged": 612,
  "bets_settled": 611,
  "losses": 14,
  "staked": 5975.92,
@@ -13,7 +13,7 @@
  "worst_day_net": -8.27,
  "days_with_bets": 15,
  "span_days": 15.4,
- "bets_per_day": 39.8,
+ "bets_per_day": 39.7,
  "by_series": {
   "KXWTI15M": {
    "bets": 84,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 1622,
+  "OK": 1623,
   "SKIP_MAINT": 16
  },
  "daily": {
@@ -154,20 +154,20 @@
   }
  },
  "diagnostic_no_path_filter": {
-  "bets_logged": 1035,
-  "bets_settled": 1033,
+  "bets_logged": 1037,
+  "bets_settled": 1035,
   "losses": 25,
-  "staked": 10072.51,
-  "net": 7.49,
-  "ret_per_dollar_pct": 0.074,
-  "boot95_lower_pct": -1.042,
-  "ret_per_dollar_plus_half_cent_pct": -0.411,
+  "staked": 10092.24,
+  "net": 7.76,
+  "ret_per_dollar_pct": 0.077,
+  "boot95_lower_pct": -1.037,
+  "ret_per_dollar_plus_half_cent_pct": -0.408,
   "worst_day_net": -35.59,
   "days_with_bets": 15,
   "removed_by_filter": {
-   "bets_settled": 422,
+   "bets_settled": 424,
    "losses": 11,
-   "net": 13.41
+   "net": 13.68
   }
  },
  "pass_bar": {
