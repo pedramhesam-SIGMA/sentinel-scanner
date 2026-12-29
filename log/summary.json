@@ -1,25 +1,25 @@
 {
  "version": "p15-1.1",
- "updated_utc": "2026-12-28T23:55:06Z",
+ "updated_utc": "2026-12-29T00:10:07Z",
  "rule": "P15-1, doc 123c section 3; paper only",
- "bets_logged": 4188,
- "bets_settled": 4185,
+ "bets_logged": 4191,
+ "bets_settled": 4188,
  "losses": 28,
- "staked": 41457.64,
- "net": 112.36,
- "ret_per_dollar_pct": 0.271,
- "boot95_lower_pct": -0.0,
+ "staked": 41487.26,
+ "net": 112.74,
+ "ret_per_dollar_pct": 0.272,
+ "boot95_lower_pct": 0.006,
  "worst_day_net": -17.62,
- "days_with_bets": 29,
+ "days_with_bets": 30,
  "span_days": 28.2,
  "bets_per_day": 148.5,
  "by_group": {
   "CMDTY": {
-   "bets": 1310,
+   "bets": 1313,
    "losses": 9,
-   "net": 32.14,
-   "staked": 12977.86,
-   "ret_per_dollar_pct": 0.248
+   "net": 32.52,
+   "staked": 13007.48,
+   "ret_per_dollar_pct": 0.25
   },
   "CRYPTO": {
    "bets": 2875,
@@ -30,7 +30,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 2675,
+  "OK": 2676,
   "SKIP_MAINT": 32,
   "PARTIAL": 2
  },
@@ -179,13 +179,18 @@
    "net": -2.26,
    "bets": 191,
    "losses": 2
+  },
+  "2026-12-29": {
+   "net": 0.38,
+   "bets": 3,
+   "losses": 0
   }
  },
  "pass_bar": {
   "bets_at_least_3000": true,
   "span_at_least_28_days": true,
   "ret_above_0.3pct": false,
-  "boot95_lower_above_0": false,
+  "boot95_lower_above_0": true,
   "worst_day_better_than_minus_40": true,
   "fee_type": "quadratic (taker only), multiplier 1, read from series list Nov 29 and Nov 30, 2026",
   "ALL_PASS": false
