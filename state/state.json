@@ -214,6 +214,30 @@
     "missed_cp:13:00",
     "missed_cp:14:00",
     "missed_cp:15:00",
+    "fire_not_configured",
+    "missed_exit"
+   ]
+  },
+  "2026-12-30": {
+   "checkpoints": {
+    "15:00": {
+     "DIA": "ENTER",
+     "IWM": "ENTER",
+     "QQQ": "ENTER",
+     "SPY": "ENTER"
+    }
+   },
+   "entries": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "DIA"
+   ],
+   "notes": [
+    "missed_cp:11:00",
+    "missed_cp:12:00",
+    "missed_cp:13:00",
+    "missed_cp:14:00",
     "fire_not_configured"
    ]
   }
@@ -225,8 +249,61 @@
   "events": [],
   "trades": []
  },
- "positions": {},
- "seq": 125,
+ "positions": {
+  "DIA": {
+   "H": "504.1800",
+   "L": "497.8900",
+   "P": "498.4000",
+   "R": "0.081081",
+   "checkpoint": "15:00",
+   "entry_date": "2026-12-30",
+   "entry_price": "498.1600",
+   "entry_time": "15:00:50",
+   "flag": "",
+   "range_pct": "0.012633",
+   "ticker": "DIA"
+  },
+  "IWM": {
+   "H": "266.8400",
+   "L": "261.6650",
+   "P": "261.8900",
+   "R": "0.043478",
+   "checkpoint": "15:00",
+   "entry_date": "2026-12-30",
+   "entry_price": "261.6800",
+   "entry_time": "15:00:50",
+   "flag": "",
+   "range_pct": "0.019777",
+   "ticker": "IWM"
+  },
+  "QQQ": {
+   "H": "677.9200",
+   "L": "665.4200",
+   "P": "667.5200",
+   "R": "0.168000",
+   "checkpoint": "15:00",
+   "entry_date": "2026-12-30",
+   "entry_price": "667.0000",
+   "entry_time": "15:00:50",
+   "flag": "",
+   "range_pct": "0.018785",
+   "ticker": "QQQ"
+  },
+  "SPY": {
+   "H": "736.9763",
+   "L": "726.9310",
+   "P": "728.3225",
+   "R": "0.138522",
+   "checkpoint": "15:00",
+   "entry_date": "2026-12-30",
+   "entry_price": "727.9000",
+   "entry_time": "15:00:50",
+   "flag": "",
+   "range_pct": "0.013819",
+   "ticker": "SPY"
+  }
+ },
+ "seq": 135,
  "totals": {
   "closed_trades": 0,
   "net_dollars": "0",
