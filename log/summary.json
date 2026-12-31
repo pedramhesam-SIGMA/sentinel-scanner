@@ -1,19 +1,19 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-31T13:08:04Z",
+ "updated_utc": "2026-12-31T13:23:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 750,
- "bets_settled": 748,
+ "bets_settled": 750,
  "losses": 16,
- "staked": 7317.48,
- "net": 2.52,
- "ret_per_dollar_pct": 0.034,
- "boot95_lower_pct": -0.631,
- "ret_per_dollar_plus_half_cent_pct": -0.449,
+ "staked": 7336.94,
+ "net": 3.06,
+ "ret_per_dollar_pct": 0.042,
+ "boot95_lower_pct": -0.622,
+ "ret_per_dollar_plus_half_cent_pct": -0.442,
  "worst_day_net": -8.27,
  "days_with_bets": 17,
  "span_days": 17.6,
- "bets_per_day": 42.6,
+ "bets_per_day": 42.7,
  "by_series": {
   "KXWTI15M": {
    "bets": 100,
@@ -23,18 +23,18 @@
    "ret_per_dollar_pct": 1.072
   },
   "KXNATGAS15M": {
-   "bets": 104,
+   "bets": 105,
    "losses": 3,
-   "net": -6.85,
-   "staked": 1016.85,
-   "ret_per_dollar_pct": -0.674
+   "net": -6.58,
+   "staked": 1026.58,
+   "ret_per_dollar_pct": -0.641
   },
   "KXPLATINUM15M": {
-   "bets": 93,
+   "bets": 94,
    "losses": 5,
-   "net": -32.99,
-   "staked": 912.99,
-   "ret_per_dollar_pct": -3.613
+   "net": -32.72,
+   "staked": 922.72,
+   "ret_per_dollar_pct": -3.546
   },
   "KXGOLD15M": {
    "bets": 97,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 1822,
+  "OK": 1823,
   "SKIP_MAINT": 24
  },
  "daily": {
@@ -158,20 +158,20 @@
    "losses": 1
   },
   "2026-12-31": {
-   "net": 4.29,
-   "bets": 19,
+   "net": 4.83,
+   "bets": 21,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 1256,
-  "bets_settled": 1254,
+  "bets_settled": 1256,
   "losses": 31,
-  "staked": 12230.59,
-  "net": -0.59,
-  "ret_per_dollar_pct": -0.005,
-  "boot95_lower_pct": -1.051,
-  "ret_per_dollar_plus_half_cent_pct": -0.49,
+  "staked": 12250.05,
+  "net": -0.05,
+  "ret_per_dollar_pct": -0.0,
+  "boot95_lower_pct": -1.048,
+  "ret_per_dollar_plus_half_cent_pct": -0.485,
   "worst_day_net": -35.59,
   "days_with_bets": 17,
   "removed_by_filter": {
