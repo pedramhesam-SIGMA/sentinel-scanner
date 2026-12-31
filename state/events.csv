@@ -134,3 +134,10 @@ seq,time_et,date,event,ticker,checkpoint,H,L,P,R,IBS,range_pct,decision,reason,d
 133,2026-12-30 15:00:50,2026-12-30,checkpoint,IWM,15:00,266.8400,261.6650,261.8900,0.043478,,0.019777,ENTER,R below 0.20,entry_price=261.6800 bars=66
 134,2026-12-30 15:00:50,2026-12-30,checkpoint,DIA,15:00,504.1800,497.8900,498.4000,0.081081,,0.012633,ENTER,R below 0.20,entry_price=498.1600 bars=66
 135,2026-12-30 15:00:50,2026-12-30,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
+136,2026-12-31 15:23:10,2026-12-31,MISSED EXIT CHECK,,,,,,,,,skipped,no usable scan in the exit window,date=2026-12-30 tickers=SPY/QQQ/IWM/DIA held=none
+137,2026-12-31 15:23:10,2026-12-31,missed checkpoint,,11:00,,,,,,,skipped,no usable scan in the window,date=2026-12-31 tickers=SPY/QQQ/IWM/DIA
+138,2026-12-31 15:23:10,2026-12-31,missed checkpoint,,12:00,,,,,,,skipped,no usable scan in the window,date=2026-12-31 tickers=SPY/QQQ/IWM/DIA
+139,2026-12-31 15:23:10,2026-12-31,missed checkpoint,,13:00,,,,,,,skipped,no usable scan in the window,date=2026-12-31 tickers=SPY/QQQ/IWM/DIA
+140,2026-12-31 15:23:10,2026-12-31,missed checkpoint,,14:00,,,,,,,skipped,no usable scan in the window,date=2026-12-31 tickers=SPY/QQQ/IWM/DIA
+141,2026-12-31 15:23:10,2026-12-31,missed checkpoint,,15:00,,,,,,,skipped,no usable scan in the window,date=2026-12-31 tickers=SPY/QQQ/IWM/DIA
+142,2026-12-31 15:23:10,2026-12-31,fire not configured,,,,,,,,,skipped,ROUTINE_FIRE_URL or ROUTINE_FIRE_TOKEN is not set,
