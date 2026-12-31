@@ -1,26 +1,26 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-31T01:23:05Z",
+ "updated_utc": "2026-12-31T01:38:05Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 733,
- "bets_settled": 731,
+ "bets_settled": 733,
  "losses": 16,
- "staked": 7151.27,
- "net": -1.27,
- "ret_per_dollar_pct": -0.018,
- "boot95_lower_pct": -0.698,
- "ret_per_dollar_plus_half_cent_pct": -0.501,
+ "staked": 7170.91,
+ "net": -0.91,
+ "ret_per_dollar_pct": -0.013,
+ "boot95_lower_pct": -0.69,
+ "ret_per_dollar_plus_half_cent_pct": -0.496,
  "worst_day_net": -8.27,
  "days_with_bets": 17,
  "span_days": 17.1,
- "bets_per_day": 42.8,
+ "bets_per_day": 42.9,
  "by_series": {
   "KXWTI15M": {
-   "bets": 98,
+   "bets": 99,
    "losses": 1,
-   "net": 10.1,
-   "staked": 959.9,
-   "ret_per_dollar_pct": 1.052
+   "net": 10.37,
+   "staked": 969.63,
+   "ret_per_dollar_pct": 1.069
   },
   "KXNATGAS15M": {
    "bets": 101,
@@ -65,15 +65,15 @@
    "ret_per_dollar_pct": 1.133
   },
   "KXBRENT15M": {
-   "bets": 81,
+   "bets": 82,
    "losses": 1,
-   "net": 8.53,
-   "staked": 791.47,
-   "ret_per_dollar_pct": 1.078
+   "net": 8.62,
+   "staked": 801.38,
+   "ret_per_dollar_pct": 1.076
   }
  },
  "slot_status_counts": {
-  "OK": 1783,
+  "OK": 1784,
   "SKIP_MAINT": 16
  },
  "daily": {
@@ -158,26 +158,26 @@
    "losses": 1
   },
   "2026-12-31": {
-   "net": 0.5,
-   "bets": 2,
+   "net": 0.86,
+   "bets": 4,
    "losses": 0
   }
  },
  "diagnostic_no_path_filter": {
   "bets_logged": 1214,
-  "bets_settled": 1210,
+  "bets_settled": 1214,
   "losses": 31,
-  "staked": 11801.42,
-  "net": -11.42,
-  "ret_per_dollar_pct": -0.097,
-  "boot95_lower_pct": -1.236,
-  "ret_per_dollar_plus_half_cent_pct": -0.581,
+  "staked": 11840.57,
+  "net": -10.57,
+  "ret_per_dollar_pct": -0.089,
+  "boot95_lower_pct": -1.215,
+  "ret_per_dollar_plus_half_cent_pct": -0.574,
   "worst_day_net": -35.59,
   "days_with_bets": 17,
   "removed_by_filter": {
-   "bets_settled": 479,
+   "bets_settled": 481,
    "losses": 15,
-   "net": -10.15
+   "net": -9.66
   }
  },
  "pass_bar": {
