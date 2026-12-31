@@ -1,6 +1,6 @@
 {
  "version": "f3-1.0",
- "updated_utc": "2026-12-31T18:53:04Z",
+ "updated_utc": "2026-12-31T19:08:04Z",
  "rule": "F3, research_b FROZEN.md 2026-12-10T17:08:53Z; paper only",
  "bets_logged": 764,
  "bets_settled": 764,
@@ -73,7 +73,7 @@
   }
  },
  "slot_status_counts": {
-  "OK": 1845,
+  "OK": 1846,
   "SKIP_MAINT": 24
  },
  "daily": {
