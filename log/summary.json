@@ -1,24 +1,24 @@
 {
  "version": "hr8-1.0",
- "updated_utc": "2027-01-01T01:52:04Z",
- "rows": 9738,
- "ok_rows": 9594,
- "slots": 1082,
+ "updated_utc": "2027-01-01T02:07:04Z",
+ "rows": 9747,
+ "ok_rows": 9603,
+ "slots": 1083,
  "first": "2026-12-20T19:45:00Z",
  "BASE": {
-  "bets": 1903,
-  "wins": 1438,
-  "net": -7.0302,
-  "cost": 1445.0302,
-  "per_dollar_pct": -0.487,
+  "bets": 1905,
+  "wins": 1439,
+  "net": -7.5369,
+  "cost": 1446.5369,
+  "per_dollar_pct": -0.521,
   "days": 13
  },
  "MODEL": {
-  "bets": 1198,
-  "wins": 932,
-  "net": 8.5032,
-  "cost": 923.4968,
-  "per_dollar_pct": 0.921,
+  "bets": 1199,
+  "wins": 933,
+  "net": 8.5762,
+  "cost": 924.4238,
+  "per_dollar_pct": 0.928,
   "days": 13
  }
 }
