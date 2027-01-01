@@ -1,13 +1,13 @@
 {
  "closed_trades": 0,
  "fire_today": "none",
- "last_scan": "2026-12-31T20:29:00-05:00",
- "note": "active from 09:30 to 16:05 ET",
+ "last_scan": "2027-01-01T15:39:02-05:00",
+ "note": "not a trading day",
  "open_positions": [
   "DIA",
   "IWM",
   "QQQ",
   "SPY"
  ],
- "status": "outside hours"
+ "status": "market closed"
 }
