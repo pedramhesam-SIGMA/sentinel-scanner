@@ -1,0 +1,5 @@
+date_et,book,polls_ok,trading_usd,reward_formula_usd,reward_counted_usd,net_usd,stop_hit,valid_day,counted
+2027-01-01,A-touch,124,-16.7080,6.1634,3.6980,-13.0100,0,0,0
+2027-01-01,A-through,124,0.0000,5.4585,3.2751,3.2751,0,0,0
+2027-01-01,B-touch,124,-23.5961,5.7759,3.4655,-20.1306,1,0,0
+2027-01-01,B-through,124,-16.3280,7.6370,4.5822,-11.7458,0,0,0
