@@ -1,11 +1,11 @@
 {
  "version": "lr1-1.1",
- "last_poll_utc": "2027-01-02T14:30:00Z",
+ "last_poll_utc": "2027-01-02T14:45:00Z",
  "counting": true,
  "day_et": "2027-01-02",
  "polls_by_day": {
   "2027-01-01": 124,
-  "2027-01-02": 117
+  "2027-01-02": 120
  },
  "verdict": "FAIL",
  "done": false,
