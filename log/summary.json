@@ -1,10 +1,10 @@
 {
  "version": "lr1-1.1",
- "last_poll_utc": "2027-01-02T04:15:00Z",
+ "last_poll_utc": "2027-01-02T04:30:00Z",
  "counting": false,
  "day_et": "2027-01-01",
  "polls_by_day": {
-  "2027-01-01": 116
+  "2027-01-01": 119
  },
  "verdict": "RUNNING",
  "done": false,
@@ -19,7 +19,7 @@
    "stop_hit": false,
    "markets_now": 8,
    "open_usd_now": 0,
-   "net_since_start": -13.2
+   "net_since_start": -13.13
   },
   "A-through": {
    "valid_days": 0,
@@ -31,7 +31,7 @@
    "stop_hit": false,
    "markets_now": 8,
    "open_usd_now": 0,
-   "net_since_start": 3.23
+   "net_since_start": 3.24
   },
   "B-touch": {
    "valid_days": 0,
@@ -55,7 +55,7 @@
    "stop_hit": false,
    "markets_now": 8,
    "open_usd_now": 0,
-   "net_since_start": -11.86
+   "net_since_start": -11.82
   }
  },
  "note": "paper only, nothing is proven"
