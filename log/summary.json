@@ -1,13 +1,13 @@
 {
  "version": "lr1-1.1",
- "last_poll_utc": "2027-01-02T05:00:00Z",
+ "last_poll_utc": "2027-01-02T05:15:00Z",
  "counting": true,
  "day_et": "2027-01-02",
  "polls_by_day": {
   "2027-01-01": 124,
-  "2027-01-02": 1
+  "2027-01-02": 4
  },
- "verdict": "RUNNING",
+ "verdict": "FAIL",
  "done": false,
  "books": {
   "A-touch": {
@@ -19,8 +19,8 @@
    "lower95_per_day": null,
    "stop_hit": false,
    "markets_now": 8,
-   "open_usd_now": 0,
-   "net_since_start": 0.0
+   "open_usd_now": 8.35,
+   "net_since_start": -16.74
   },
   "A-through": {
    "valid_days": 0,
@@ -29,10 +29,10 @@
    "reward_counted_usd": 0,
    "net_per_day": null,
    "lower95_per_day": null,
-   "stop_hit": false,
+   "stop_hit": true,
    "markets_now": 8,
    "open_usd_now": 0,
-   "net_since_start": 0.0
+   "net_since_start": -20.9
   },
   "B-touch": {
    "valid_days": 0,
@@ -43,8 +43,8 @@
    "lower95_per_day": null,
    "stop_hit": false,
    "markets_now": 8,
-   "open_usd_now": 0,
-   "net_since_start": 0.0
+   "open_usd_now": 4.86,
+   "net_since_start": -2.51
   },
   "B-through": {
    "valid_days": 0,
@@ -53,10 +53,10 @@
    "reward_counted_usd": 0,
    "net_per_day": null,
    "lower95_per_day": null,
-   "stop_hit": false,
+   "stop_hit": true,
    "markets_now": 8,
    "open_usd_now": 0,
-   "net_since_start": 0.0
+   "net_since_start": -22.08
   }
  },
  "note": "paper only, nothing is proven"
