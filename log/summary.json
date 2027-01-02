@@ -1,11 +1,11 @@
 {
  "version": "lr1-1.1",
- "last_poll_utc": "2027-01-02T07:00:00Z",
+ "last_poll_utc": "2027-01-02T07:15:00Z",
  "counting": true,
  "day_et": "2027-01-02",
  "polls_by_day": {
   "2027-01-01": 124,
-  "2027-01-02": 26
+  "2027-01-02": 29
  },
  "verdict": "FAIL",
  "done": false,
@@ -19,8 +19,8 @@
    "lower95_per_day": null,
    "stop_hit": false,
    "markets_now": 8,
-   "open_usd_now": 8.33,
-   "net_since_start": -15.58
+   "open_usd_now": 10.69,
+   "net_since_start": -10.38
   },
   "A-through": {
    "valid_days": 0,
